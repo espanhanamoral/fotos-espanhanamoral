@@ -1,0 +1,189 @@
+name: Buscar fotos (Wikimedia Commons)
+
+# Busca fotos de licença livre (CC0, domínio público, CC BY, CC BY-SA) para o @espanhanamoral.
+# - Disparo manual (aba Actions > Run workflow) ou por arquivo pedidos/<lote>.json no branch main.
+# - Resultado no branch "fotos", pasta <lote>/ (fotos + indice.json com autor, licença e link).
+# - O branch "fotos" guarda sempre 1 único commit: o histórico não cresce.
+# - Lotes com mais de 7 dias são apagados a cada execução e toda segunda-feira.
+# - Pedido repetido (mesmo conteúdo) é ignorado. Só uma execução por vez.
+# - Não usa nenhuma senha: só o token temporário do próprio GitHub Actions.
+
+on:
+  workflow_dispatch:
+    inputs:
+      pedido:
+        description: "Pedido em JSON (lote, n, pedidos)"
+        required: true
+        default: '{"lote":"2026-12-01-alicante","n":8,"pedidos":{"capa":["Alicante Explanada de España palmeras","Alicante skyline Castillo de Santa Bárbara","Playa del Postiguet Alicante","Alicante panorama"],"aluguel":["Alicante edificios balcones calle","Alicante casco antiguo fachadas","Rambla de Méndez Núñez Alicante"],"transporte":["TRAM Alicante","Tranvía de Alicante","TRAM Alacant Luceros"],"emprego":["Puerto de Alicante","Mercado Central de Alicante","Alicante marina port"],"pros_contras":["Playa del Postiguet","Alicante beach","Paseo de la Explanada Alicante"],"final":["Castillo de Santa Bárbara Alicante","Alicante night","Alicante from Santa Barbara castle"]}}'
+  push:
+    branches: [main]
+    paths: ["pedidos/*.json"]
+  schedule:
+    - cron: "17 3 * * 1"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: buscar-fotos
+  cancel-in-progress: false
+
+jobs:
+  buscar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 2
+
+      - name: Listar pedidos
+        env:
+          EVENTO: ${{ github.event_name }}
+          PEDIDO: ${{ inputs.pedido }}
+        run: |
+          mkdir -p /tmp/ped
+          : > /tmp/pedidos.txt
+          if [ "$EVENTO" = "workflow_dispatch" ]; then
+            printf '%s' "$PEDIDO" > /tmp/ped/manual.json
+            echo /tmp/ped/manual.json > /tmp/pedidos.txt
+          elif [ "$EVENTO" = "push" ]; then
+            git diff --name-only --diff-filter=AM HEAD~1 HEAD -- 'pedidos/*.json' > /tmp/pedidos.txt 2>/dev/null || true
+          fi
+          echo "Pedidos:"; cat /tmp/pedidos.txt
+
+      - name: Trazer lotes atuais
+        run: |
+          mkdir -p /tmp/saida
+          if git ls-remote --exit-code origin fotos >/dev/null 2>&1; then
+            git fetch -q --depth 1 origin fotos
+            git --work-tree=/tmp/saida checkout -q FETCH_HEAD -- .
+            git reset -q
+          fi
+
+      - name: Buscar fotos, evitar duplicação e limpar antigos
+        run: |
+          set +e
+          python3 - /tmp/saida $(cat /tmp/pedidos.txt) <<'PY'
+          import datetime as dt, hashlib, html, json, os, re, shutil, sys, time, urllib.parse, urllib.request
+
+          UA = {"User-Agent": "EspanhaNaMoralFotos/1.0 (https://github.com/espanhanamoral/fotos-espanhanamoral)"}
+          API = "https://commons.wikimedia.org/w/api.php?"
+          DIAS = 7
+          LOTE_RE = re.compile(r"^20\d\d-\d\d-\d\d-[a-z0-9_-]{1,60}$")
+
+          def get(url):
+              for t in range(3):
+                  try:
+                      return urllib.request.urlopen(urllib.request.Request(url, headers=UA), timeout=40).read()
+                  except Exception:
+                      if t == 2: raise
+                      time.sleep(3 * (t + 1))
+
+          def limpa(s):
+              return re.sub(r"\s+", " ", html.unescape(re.sub(r"<[^>]+>", "", s or ""))).strip()
+
+          def livre(lic):
+              low = lic.lower().strip()
+              if not low.startswith(("cc0", "public domain", "pd", "cc by", "cc-by")): return False
+              return not re.search(r"(^|[\s-])(nc|nd)([\s-]|$)", low)
+
+          def buscar(termo):
+              p = {"action": "query", "format": "json", "generator": "search", "gsrsearch": termo + " filetype:bitmap",
+                   "gsrnamespace": 6, "gsrlimit": 30, "prop": "imageinfo",
+                   "iiprop": "url|size|mime|extmetadata", "iiurlwidth": 1600}
+              d = json.loads(get(API + urllib.parse.urlencode(p)))
+              return sorted(d.get("query", {}).get("pages", {}).values(), key=lambda x: x.get("index", 99))
+
+          def validar(ped):
+              lote = str(ped.get("lote", "")).lower()
+              if not LOTE_RE.match(lote): raise ValueError(f"lote inválido: {lote!r}")
+              pastas = ped.get("pedidos")
+              if not isinstance(pastas, dict) or not 1 <= len(pastas) <= 10: raise ValueError("1 a 10 pastas")
+              for k, v in pastas.items():
+                  if not re.match(r"^[a-z0-9_-]{1,40}$", k): raise ValueError(f"pasta inválida: {k!r}")
+                  if not isinstance(v, list) or not 1 <= len(v) <= 6: raise ValueError(f"{k}: 1 a 6 termos")
+              return lote, {k: [str(t)[:120] for t in v] for k, v in pastas.items()}, max(1, min(int(ped.get("n", 8)), 10))
+
+          def executar(pastas, saida, n, extra):
+              os.makedirs(saida, exist_ok=True)
+              usados, indice, erros = set(), {}, []
+              for pasta, termos in pastas.items():
+                  os.makedirs(os.path.join(saida, pasta), exist_ok=True)
+                  res = []
+                  for termo in termos:
+                      if len(res) >= n: break
+                      try: pages = buscar(termo)
+                      except Exception as ex: erros.append(f"{pasta}: busca '{termo}': {ex}"); continue
+                      for p in pages:
+                          if len(res) >= n: break
+                          ii = (p.get("imageinfo") or [{}])[0]; md = ii.get("extmetadata", {})
+                          lic = limpa(md.get("LicenseShortName", {}).get("value", ""))
+                          if p.get("title") in usados or ii.get("mime") not in ("image/jpeg", "image/png") or ii.get("width", 0) < 1200: continue
+                          if not livre(lic) or not ii.get("thumburl"): continue
+                          autor = limpa(md.get("Artist", {}).get("value", "")) or "autor desconhecido"
+                          try: dados = get(ii["thumburl"])
+                          except Exception as ex: erros.append(f"{pasta}: download {p.get('title')}: {ex}"); continue
+                          if len(dados) < 10000: continue
+                          arq = f"c{len(res) + 1}.jpg"
+                          open(os.path.join(saida, pasta, arq), "wb").write(dados)
+                          usados.add(p.get("title"))
+                          res.append({"arquivo": f"{pasta}/{arq}", "termo": termo, "titulo": p.get("title"), "autor": autor,
+                                      "licenca": lic, "licenca_url": limpa(md.get("LicenseUrl", {}).get("value", "")),
+                                      "credito": f"Foto: {autor[:40]} / Wikimedia Commons, {lic}",
+                                      "pagina": ii.get("descriptionurl"), "largura": ii.get("width"), "altura": ii.get("height")})
+                          time.sleep(0.3)
+                  indice[pasta] = res
+                  print(f"[{pasta}] {len(res)} candidatas")
+              total = sum(len(v) for v in indice.values())
+              info = {"status": "ok" if total else "vazio", "gerado_em": time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime()),
+                      "total": total, "erros": erros, **extra, "pastas": indice}
+              json.dump(info, open(os.path.join(saida, "indice.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+
+          saida = sys.argv[1]; os.makedirs(saida, exist_ok=True)
+          limite = dt.date.today() - dt.timedelta(days=DIAS)
+          for nome in sorted(os.listdir(saida)):
+              try:
+                  if os.path.isdir(os.path.join(saida, nome)) and dt.date.fromisoformat(nome[:10]) < limite:
+                      shutil.rmtree(os.path.join(saida, nome)); print("limpeza:", nome)
+              except ValueError:
+                  pass
+          falhas = 0
+          for arq in [a for a in sys.argv[2:] if os.path.isfile(a)]:
+              bruto = open(arq, "rb").read().strip()
+              sha = hashlib.sha256(bruto).hexdigest()[:16]
+              try:
+                  lote, pastas, n = validar(json.loads(bruto))
+                  if dt.date.fromisoformat(lote[:10]) < limite: print(f"{lote}: antigo, ignorado"); continue
+              except Exception as ex:
+                  print(f"::error::{arq}: {ex}"); falhas += 1; continue
+              idx = os.path.join(saida, lote, "indice.json")
+              if os.path.exists(idx):
+                  try:
+                      a = json.load(open(idx, encoding="utf-8"))
+                      if a.get("pedido_sha") == sha and a.get("status") == "ok": print(f"{lote}: já atendido, pulando"); continue
+                  except Exception: pass
+              shutil.rmtree(os.path.join(saida, lote), ignore_errors=True)
+              try: executar(pastas, os.path.join(saida, lote), n, {"lote": lote, "pedido_sha": sha})
+              except Exception as ex: print(f"::error::{lote}: {ex}"); falhas += 1
+          sys.exit(1 if falhas else 0)
+          PY
+          echo "STATUS_BUSCA=$?" >> "$GITHUB_ENV"
+
+      - name: Publicar no branch fotos (1 commit só)
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          cd /tmp/saida
+          rm -rf .git
+          printf '# Fotos (gerado automaticamente)\n\nCada pasta é um lote. Autor, licença e link de cada foto estão em `<lote>/indice.json`.\n' > README.md
+          git init -q -b fotos
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          git commit -q -m "Fotos atualizadas $(date -u +%FT%TZ)"
+          git push -q -f "https://x-access-token:${GH_TOKEN}@github.com/${GITHUB_REPOSITORY}.git" fotos
+          ls -1d */ 2>/dev/null || true
+
+      - name: Resultado
+        run: exit "${STATUS_BUSCA:-0}"
