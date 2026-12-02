@@ -1,0 +1,246 @@
+{
+ "status": "ok",
+ "gerado_em": "2026-12-02T07:08:55Z",
+ "total": 19,
+ "erros": [],
+ "lote": "2026-12-02-identidade",
+ "pedido_sha": "ae11626489b10c20",
+ "pastas": {
+  "capa": [
+   {
+    "arquivo": "capa/c1.jpg",
+    "termo": "Gran Vía Madrid atardecer",
+    "titulo": "File:Callao + Capitol + Gran Vía (Madrid) (23815769052).jpg",
+    "autor": "Álvaro Ibáñez from Madrid, Spain",
+    "licenca": "CC BY 2.0",
+    "licenca_url": "https://creativecommons.org/licenses/by/2.0",
+    "credito": "Foto: Álvaro Ibáñez from Madrid, Spain / Wikimedia Commons, CC BY 2.0",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Callao_%2B_Capitol_%2B_Gran_V%C3%ADa_(Madrid)_(23815769052).jpg",
+    "largura": 3024,
+    "altura": 3742
+   },
+   {
+    "arquivo": "capa/c2.jpg",
+    "termo": "Gran Vía Madrid atardecer",
+    "titulo": "File:Gran Via-atardecer.jpg",
+    "autor": "Nemo",
+    "licenca": "CC BY-SA 4.0",
+    "licenca_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "credito": "Foto: Nemo / Wikimedia Commons, CC BY-SA 4.0",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Gran_Via-atardecer.jpg",
+    "largura": 3536,
+    "altura": 5302
+   },
+   {
+    "arquivo": "capa/c3.jpg",
+    "termo": "Gran Vía Madrid atardecer",
+    "titulo": "File:Paseo del Prado - Plaza de Cibeles - Banco de España - Gran Vía.jpg",
+    "autor": "Gonce Lomad",
+    "licenca": "CC BY-SA 4.0",
+    "licenca_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "credito": "Foto: Gonce Lomad / Wikimedia Commons, CC BY-SA 4.0",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Paseo_del_Prado_-_Plaza_de_Cibeles_-_Banco_de_Espa%C3%B1a_-_Gran_V%C3%ADa.jpg",
+    "largura": 1440,
+    "altura": 1080
+   },
+   {
+    "arquivo": "capa/c4.jpg",
+    "termo": "Puerta del Sol Madrid noche",
+    "titulo": "File:Puerta del Sol - February 2024 - Madrid 02.jpg",
+    "autor": "Javier Pérez Montes",
+    "licenca": "CC BY-SA 4.0",
+    "licenca_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "credito": "Foto: Javier Pérez Montes / Wikimedia Commons, CC BY-SA 4.0",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Puerta_del_Sol_-_February_2024_-_Madrid_02.jpg",
+    "largura": 5840,
+    "altura": 3894
+   },
+   {
+    "arquivo": "capa/c5.jpg",
+    "termo": "Puerta del Sol Madrid noche",
+    "titulo": "File:Puerta del Sol - February 2024 - Madrid 01.jpg",
+    "autor": "Javier Pérez Montes",
+    "licenca": "CC BY-SA 4.0",
+    "licenca_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "credito": "Foto: Javier Pérez Montes / Wikimedia Commons, CC BY-SA 4.0",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Puerta_del_Sol_-_February_2024_-_Madrid_01.jpg",
+    "largura": 6000,
+    "altura": 4000
+   },
+   {
+    "arquivo": "capa/c6.jpg",
+    "termo": "Puerta del Sol Madrid noche",
+    "titulo": "File:Puerta del Sol - February 2024 - Madrid 05.jpg",
+    "autor": "Javier Perez Montes",
+    "licenca": "CC BY-SA 4.0",
+    "licenca_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "credito": "Foto: Javier Perez Montes / Wikimedia Commons, CC BY-SA 4.0",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Puerta_del_Sol_-_February_2024_-_Madrid_05.jpg",
+    "largura": 6000,
+    "altura": 4000
+   }
+  ],
+  "vivienda": [
+   {
+    "arquivo": "vivienda/c1.jpg",
+    "termo": "Lavapiés balcones",
+    "titulo": "File:Lavapies - Ave Maria - Madrid 02.jpg",
+    "autor": "Javier Perez Montes",
+    "licenca": "CC BY-SA 4.0",
+    "licenca_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "credito": "Foto: Javier Perez Montes / Wikimedia Commons, CC BY-SA 4.0",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Lavapies_-_Ave_Maria_-_Madrid_02.jpg",
+    "largura": 3160,
+    "altura": 3950
+   }
+  ],
+  "dinero": [
+   {
+    "arquivo": "dinero/c1.jpg",
+    "termo": "Gran Vía Madrid peatones",
+    "titulo": "File:La Gran Vía ganará 5.400 metros cuadrados para los peatones a partir de Navidad 02.jpg",
+    "autor": "Diario de Madrid",
+    "licenca": "CC BY 4.0",
+    "licenca_url": "https://creativecommons.org/licenses/by/4.0",
+    "credito": "Foto: Diario de Madrid / Wikimedia Commons, CC BY 4.0",
+    "pagina": "https://commons.wikimedia.org/wiki/File:La_Gran_V%C3%ADa_ganar%C3%A1_5.400_metros_cuadrados_para_los_peatones_a_partir_de_Navidad_02.jpg",
+    "largura": 1500,
+    "altura": 1000
+   },
+   {
+    "arquivo": "dinero/c2.jpg",
+    "termo": "Gran Vía Madrid peatones",
+    "titulo": "File:La Gran Vía ganará 5.400 metros cuadrados para los peatones a partir de Navidad 01.jpg",
+    "autor": "Diario de Madrid",
+    "licenca": "CC BY 4.0",
+    "licenca_url": "https://creativecommons.org/licenses/by/4.0",
+    "credito": "Foto: Diario de Madrid / Wikimedia Commons, CC BY 4.0",
+    "pagina": "https://commons.wikimedia.org/wiki/File:La_Gran_V%C3%ADa_ganar%C3%A1_5.400_metros_cuadrados_para_los_peatones_a_partir_de_Navidad_01.jpg",
+    "largura": 1500,
+    "altura": 1000
+   },
+   {
+    "arquivo": "dinero/c3.jpg",
+    "termo": "Gran Vía Madrid peatones",
+    "titulo": "File:La Gran Vía ganará 5.400 metros cuadrados para los peatones a partir de Navidad 03.jpg",
+    "autor": "Diario de Madrid",
+    "licenca": "CC BY 4.0",
+    "licenca_url": "https://creativecommons.org/licenses/by/4.0",
+    "credito": "Foto: Diario de Madrid / Wikimedia Commons, CC BY 4.0",
+    "pagina": "https://commons.wikimedia.org/wiki/File:La_Gran_V%C3%ADa_ganar%C3%A1_5.400_metros_cuadrados_para_los_peatones_a_partir_de_Navidad_03.jpg",
+    "largura": 1342,
+    "altura": 1000
+   },
+   {
+    "arquivo": "dinero/c4.jpg",
+    "termo": "Gran Vía Madrid peatones",
+    "titulo": "File:Abre la nueva Gran Vía, el corazón más grande de Madrid 05.jpg",
+    "autor": "Diario de Madrid",
+    "licenca": "CC BY 4.0",
+    "licenca_url": "https://creativecommons.org/licenses/by/4.0",
+    "credito": "Foto: Diario de Madrid / Wikimedia Commons, CC BY 4.0",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Abre_la_nueva_Gran_V%C3%ADa,_el_coraz%C3%B3n_m%C3%A1s_grande_de_Madrid_05.jpg",
+    "largura": 1500,
+    "altura": 1000
+   },
+   {
+    "arquivo": "dinero/c5.jpg",
+    "termo": "Gran Vía Madrid peatones",
+    "titulo": "File:Abre la nueva Gran Vía, el corazón más grande de Madrid 04.jpg",
+    "autor": "Diario de Madrid",
+    "licenca": "CC BY 4.0",
+    "licenca_url": "https://creativecommons.org/licenses/by/4.0",
+    "credito": "Foto: Diario de Madrid / Wikimedia Commons, CC BY 4.0",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Abre_la_nueva_Gran_V%C3%ADa,_el_coraz%C3%B3n_m%C3%A1s_grande_de_Madrid_04.jpg",
+    "largura": 1500,
+    "altura": 1000
+   },
+   {
+    "arquivo": "dinero/c6.jpg",
+    "termo": "Gran Vía Madrid peatones",
+    "titulo": "File:Abre la nueva Gran Vía, el corazón más grande de Madrid 03.jpg",
+    "autor": "Diario de Madrid",
+    "licenca": "CC BY 4.0",
+    "licenca_url": "https://creativecommons.org/licenses/by/4.0",
+    "credito": "Foto: Diario de Madrid / Wikimedia Commons, CC BY 4.0",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Abre_la_nueva_Gran_V%C3%ADa,_el_coraz%C3%B3n_m%C3%A1s_grande_de_Madrid_03.jpg",
+    "largura": 1500,
+    "altura": 1000
+   }
+  ],
+  "final": [
+   {
+    "arquivo": "final/c1.jpg",
+    "termo": "Congreso de los Diputados leones",
+    "titulo": "File:Congreso de los Diputados, Leones, Madrid, España, 2015.JPG",
+    "autor": "Benjamín Núñez González",
+    "licenca": "CC BY-SA 4.0",
+    "licenca_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "credito": "Foto: Benjamín Núñez González / Wikimedia Commons, CC BY-SA 4.0",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Congreso_de_los_Diputados,_Leones,_Madrid,_Espa%C3%B1a,_2015.JPG",
+    "largura": 4000,
+    "altura": 3000
+   },
+   {
+    "arquivo": "final/c2.jpg",
+    "termo": "Congreso de los Diputados leones",
+    "titulo": "File:Madrid - Congreso de los Diputados 01.jpg",
+    "autor": "Selbymay",
+    "licenca": "CC BY-SA 3.0",
+    "licenca_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "credito": "Foto: Selbymay / Wikimedia Commons, CC BY-SA 3.0",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Madrid_-_Congreso_de_los_Diputados_01.jpg",
+    "largura": 3954,
+    "altura": 3084
+   },
+   {
+    "arquivo": "final/c3.jpg",
+    "termo": "Congreso de los Diputados leones",
+    "titulo": "File:Congreso de los Diputados, Madrid – Daoíz, Luis.jpg",
+    "autor": "Alta Falisa",
+    "licenca": "CC BY-SA 4.0",
+    "licenca_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "credito": "Foto: Alta Falisa / Wikimedia Commons, CC BY-SA 4.0",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Congreso_de_los_Diputados,_Madrid_%E2%80%93_Dao%C3%ADz,_Luis.jpg",
+    "largura": 2565,
+    "altura": 1924
+   },
+   {
+    "arquivo": "final/c4.jpg",
+    "termo": "Congreso de los Diputados leones",
+    "titulo": "File:Congreso de los Diputados (España) 13.jpg",
+    "autor": "Tomás Fano",
+    "licenca": "CC BY-SA 2.0",
+    "licenca_url": "https://creativecommons.org/licenses/by-sa/2.0",
+    "credito": "Foto: Tomás Fano / Wikimedia Commons, CC BY-SA 2.0",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Congreso_de_los_Diputados_(Espa%C3%B1a)_13.jpg",
+    "largura": 2848,
+    "altura": 4272
+   },
+   {
+    "arquivo": "final/c5.jpg",
+    "termo": "Congreso de los Diputados leones",
+    "titulo": "File:Congreso de los Diputados (España) 12.jpg",
+    "autor": "Alex Castellá from Spain",
+    "licenca": "CC BY 2.0",
+    "licenca_url": "https://creativecommons.org/licenses/by/2.0",
+    "credito": "Foto: Alex Castellá from Spain / Wikimedia Commons, CC BY 2.0",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Congreso_de_los_Diputados_(Espa%C3%B1a)_12.jpg",
+    "largura": 2692,
+    "altura": 3767
+   },
+   {
+    "arquivo": "final/c6.jpg",
+    "termo": "Congreso de los Diputados leones",
+    "titulo": "File:Congreso de los Diputados (España) 08.jpg",
+    "autor": "Teófilo Ruiz Suárez from Spain",
+    "licenca": "CC BY-SA 2.0",
+    "licenca_url": "https://creativecommons.org/licenses/by-sa/2.0",
+    "credito": "Foto: Teófilo Ruiz Suárez from Spain / Wikimedia Commons, CC BY-SA 2.0",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Congreso_de_los_Diputados_(Espa%C3%B1a)_08.jpg",
+    "largura": 3456,
+    "altura": 2304
+   }
+  ]
+ }
+}
