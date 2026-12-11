@@ -1,0 +1,10 @@
+{"lote": "2026-12-11-1150-aeroporto-barcelona", "n": 8, "pedidos": {
+"capa": ["Barcelona El Prat Airport Terminal 1", "Aeropuerto de Barcelona-El Prat T1 exterior", "Barcelona airport terminal 1 building", "Aeroport del Prat Terminal 1", "El Prat airport aerial"],
+"s1": ["Barcelona El Prat Terminal 2", "Aeropuerto Barcelona T2 edificio", "Barcelona airport T2B", "Aeroport del Prat Terminal 2"],
+"s2": ["Aerobús Barcelona", "Aerobus Barcelona airport bus", "Aerobús Plaça Catalunya", "Barcelona Aerobus A1"],
+"s3": ["Metro L9 Sud Barcelona", "Estació Aeroport T1 L9 Sud", "Barcelona metro line 9 airport", "L9 Sud train TMB"],
+"s4": ["Rodalies R2 Nord Barcelona", "Estació Aeroport Rodalies", "Renfe Rodalies Barcelona train", "Rodalies de Catalunya 447"],
+"s5": ["Taxi Barcelona", "Barcelona taxi yellow black", "Taxis Barcelona aeropuerto", "Barcelona taxi rank"],
+"s6": ["Plaça de Catalunya Barcelona", "Plaza de Cataluña Barcelona", "Plaça Catalunya aerial", "Plaza Cataluña fuentes"],
+"final": ["Barcelona airport plane landing", "Avión aterrizando El Prat", "Barcelona airport apron aircraft", "El Prat airport control tower"]
+}}
