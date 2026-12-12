@@ -1,0 +1,206 @@
+{
+ "status": "ok",
+ "gerado_em": "2026-12-11T10:56:30Z",
+ "total": 16,
+ "erros": [],
+ "lote": "2026-12-11-1150-aeroporto-barcelona-b",
+ "pedido_sha": "f2f75576f9dd7661",
+ "pastas": {
+  "s4": [
+   {
+    "arquivo": "s4/c1.jpg",
+    "termo": "Estació de l'Aeroport Rodalies Barcelona",
+    "titulo": "File:Renfe 465 xxx Aeroport 2016-03-15.jpg",
+    "autor": "Patrick1977",
+    "licenca": "CC BY-SA 4.0",
+    "licenca_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "credito": "Foto: Patrick1977 / Wikimedia Commons, CC BY-SA 4.0",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Renfe_465_xxx_Aeroport_2016-03-15.jpg",
+    "largura": 2307,
+    "altura": 1536
+   },
+   {
+    "arquivo": "s4/c2.jpg",
+    "termo": "Estació de l'Aeroport Rodalies Barcelona",
+    "titulo": "File:Estació d'Aeroport.jpg",
+    "autor": "Josep Maria 15.",
+    "licenca": "CC BY-SA 3.0",
+    "licenca_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "credito": "Foto: Josep Maria 15. / Wikimedia Commons, CC BY-SA 3.0",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Estaci%C3%B3_d%27Aeroport.jpg",
+    "largura": 2048,
+    "altura": 1536
+   },
+   {
+    "arquivo": "s4/c3.jpg",
+    "termo": "Estació de l'Aeroport Rodalies Barcelona",
+    "titulo": "File:Aeroport railway station (El Prat de Llobregat) 01.jpg",
+    "autor": "Chris j wood",
+    "licenca": "CC BY-SA 4.0",
+    "licenca_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "credito": "Foto: Chris j wood / Wikimedia Commons, CC BY-SA 4.0",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Aeroport_railway_station_(El_Prat_de_Llobregat)_01.jpg",
+    "largura": 4128,
+    "altura": 2322
+   },
+   {
+    "arquivo": "s4/c4.jpg",
+    "termo": "Estació de l'Aeroport Rodalies Barcelona",
+    "titulo": "File:Aeroport railway station (El Prat de Llobregat) 02.jpg",
+    "autor": "Chris j wood",
+    "licenca": "CC BY-SA 4.0",
+    "licenca_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "credito": "Foto: Chris j wood / Wikimedia Commons, CC BY-SA 4.0",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Aeroport_railway_station_(El_Prat_de_Llobregat)_02.jpg",
+    "largura": 4128,
+    "altura": 2322
+   },
+   {
+    "arquivo": "s4/c5.jpg",
+    "termo": "Estació de l'Aeroport Rodalies Barcelona",
+    "titulo": "File:Aeroport railway station (El Prat de Llobregat) 03.jpg",
+    "autor": "Chris j wood",
+    "licenca": "CC BY-SA 4.0",
+    "licenca_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "credito": "Foto: Chris j wood / Wikimedia Commons, CC BY-SA 4.0",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Aeroport_railway_station_(El_Prat_de_Llobregat)_03.jpg",
+    "largura": 4128,
+    "altura": 2322
+   },
+   {
+    "arquivo": "s4/c6.jpg",
+    "termo": "Estació de l'Aeroport Rodalies Barcelona",
+    "titulo": "File:Estació Bellvitge 01 2020.jpg",
+    "autor": "9pm",
+    "licenca": "CC BY-SA 4.0",
+    "licenca_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "credito": "Foto: 9pm / Wikimedia Commons, CC BY-SA 4.0",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Estaci%C3%B3_Bellvitge_01_2020.jpg",
+    "largura": 4032,
+    "altura": 3024
+   },
+   {
+    "arquivo": "s4/c7.jpg",
+    "termo": "Estació de l'Aeroport Rodalies Barcelona",
+    "titulo": "File:Aeropuerto Barcelona, interior de la estación de trenes, punto kilométrico en guardachoque.JPG",
+    "autor": "Geogast",
+    "licenca": "CC BY 4.0",
+    "licenca_url": "https://creativecommons.org/licenses/by/4.0",
+    "credito": "Foto: Geogast / Wikimedia Commons, CC BY 4.0",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Aeropuerto_Barcelona,_interior_de_la_estaci%C3%B3n_de_trenes,_punto_kilom%C3%A9trico_en_guardachoque.JPG",
+    "largura": 2816,
+    "altura": 2112
+   },
+   {
+    "arquivo": "s4/c8.jpg",
+    "termo": "Estació de l'Aeroport Rodalies Barcelona",
+    "titulo": "File:Aeropuerto Barcelona, interior de la estación de trenes, plataformas.JPG",
+    "autor": "Geogast",
+    "licenca": "CC BY 4.0",
+    "licenca_url": "https://creativecommons.org/licenses/by/4.0",
+    "credito": "Foto: Geogast / Wikimedia Commons, CC BY 4.0",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Aeropuerto_Barcelona,_interior_de_la_estaci%C3%B3n_de_trenes,_plataformas.JPG",
+    "largura": 2816,
+    "altura": 2112
+   }
+  ],
+  "final": [
+   {
+    "arquivo": "final/c1.jpg",
+    "termo": "Barcelona airport runway aircraft",
+    "titulo": "File:Barcelona (El Prat) Airport LEBL?BCN (49853969837).jpg",
+    "autor": "Mike McBey",
+    "licenca": "CC BY 2.0",
+    "licenca_url": "https://creativecommons.org/licenses/by/2.0",
+    "credito": "Foto: Mike McBey / Wikimedia Commons, CC BY 2.0",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Barcelona_(El_Prat)_Airport_LEBL%3FBCN_(49853969837).jpg",
+    "largura": 6881,
+    "altura": 3161
+   },
+   {
+    "arquivo": "final/c2.jpg",
+    "termo": "Barcelona airport runway aircraft",
+    "titulo": "File:Barcelona Airport by night (46021906535).jpg",
+    "autor": "Mike McBey",
+    "licenca": "CC BY 2.0",
+    "licenca_url": "https://creativecommons.org/licenses/by/2.0",
+    "credito": "Foto: Mike McBey / Wikimedia Commons, CC BY 2.0",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Barcelona_Airport_by_night_(46021906535).jpg",
+    "largura": 7200,
+    "altura": 4037
+   },
+   {
+    "arquivo": "final/c3.jpg",
+    "termo": "Barcelona airport runway aircraft",
+    "titulo": "File:Barcelona-El Prat International Airport (BCN) (28926669387).jpg",
+    "autor": "Charles from Port Chester, New York",
+    "licenca": "CC BY 2.0",
+    "licenca_url": "https://creativecommons.org/licenses/by/2.0",
+    "credito": "Foto: Charles from Port Chester, New York / Wikimedia Commons, CC BY 2.0",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Barcelona-El_Prat_International_Airport_(BCN)_(28926669387).jpg",
+    "largura": 4583,
+    "altura": 2456
+   },
+   {
+    "arquivo": "final/c4.jpg",
+    "termo": "Barcelona airport runway aircraft",
+    "titulo": "File:A steep climbout from Barcelona (50953510138).jpg",
+    "autor": "Mike McBey",
+    "licenca": "CC BY 2.0",
+    "licenca_url": "https://creativecommons.org/licenses/by/2.0",
+    "credito": "Foto: Mike McBey / Wikimedia Commons, CC BY 2.0",
+    "pagina": "https://commons.wikimedia.org/wiki/File:A_steep_climbout_from_Barcelona_(50953510138).jpg",
+    "largura": 5530,
+    "altura": 2586
+   },
+   {
+    "arquivo": "final/c5.jpg",
+    "termo": "Barcelona airport runway aircraft",
+    "titulo": "File:Spot the (Barcelona) spotters (50846099417).jpg",
+    "autor": "Mike McBey",
+    "licenca": "CC BY 2.0",
+    "licenca_url": "https://creativecommons.org/licenses/by/2.0",
+    "credito": "Foto: Mike McBey / Wikimedia Commons, CC BY 2.0",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Spot_the_(Barcelona)_spotters_(50846099417).jpg",
+    "largura": 3044,
+    "altura": 1694
+   },
+   {
+    "arquivo": "final/c6.jpg",
+    "termo": "Barcelona airport runway aircraft",
+    "titulo": "File:Finnair A321 OH-LZA at EFHK on 20150529.jpg",
+    "autor": "Valentin Hintikka from Finland",
+    "licenca": "CC BY-SA 2.0",
+    "licenca_url": "https://creativecommons.org/licenses/by-sa/2.0",
+    "credito": "Foto: Valentin Hintikka from Finland / Wikimedia Commons, CC BY-SA 2.0",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Finnair_A321_OH-LZA_at_EFHK_on_20150529.jpg",
+    "largura": 3724,
+    "altura": 2277
+   },
+   {
+    "arquivo": "final/c7.jpg",
+    "termo": "Barcelona airport runway aircraft",
+    "titulo": "File:Country Club Drive at Old Estate Road, and DAL A330 Flying Nearby, Strathmore, Manhasset, Long Island, New York May 26, 2022.jpg",
+    "autor": "AITFFan1",
+    "licenca": "CC BY-SA 4.0",
+    "licenca_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "credito": "Foto: AITFFan1 / Wikimedia Commons, CC BY-SA 4.0",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Country_Club_Drive_at_Old_Estate_Road,_and_DAL_A330_Flying_Nearby,_Strathmore,_Manhasset,_Long_Island,_New_York_May_26,_2022.jpg",
+    "largura": 4032,
+    "altura": 3024
+   },
+   {
+    "arquivo": "final/c8.jpg",
+    "termo": "Barcelona airport runway aircraft",
+    "titulo": "File:Airbus A321 - Iberia (32823779598).jpg",
+    "autor": "Mike McBey",
+    "licenca": "CC BY 2.0",
+    "licenca_url": "https://creativecommons.org/licenses/by/2.0",
+    "credito": "Foto: Mike McBey / Wikimedia Commons, CC BY 2.0",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Airbus_A321_-_Iberia_(32823779598).jpg",
+    "largura": 7368,
+    "altura": 3706
+   }
+  ]
+ }
+}

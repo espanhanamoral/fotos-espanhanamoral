@@ -1,0 +1,48 @@
+{
+ "status": "ok",
+ "gerado_em": "2026-12-07T09:15:33Z",
+ "total": 3,
+ "erros": [],
+ "lote": "2026-12-07-teste-padrao",
+ "pedido_sha": "d9d697cc8bed6f1c",
+ "pastas": {
+  "capa": [
+   {
+    "arquivo": "capa/c1.jpg",
+    "termo": "Plaza Mayor Madrid",
+    "titulo": "File:Plaza Mayor de Madrid - 01.jpg",
+    "autor": "Carlos Delgado",
+    "licenca": "CC BY-SA 3.0",
+    "licenca_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "credito": "Foto: Carlos Delgado / Wikimedia Commons, CC BY-SA 3.0",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Plaza_Mayor_de_Madrid_-_01.jpg",
+    "largura": 3888,
+    "altura": 2916
+   },
+   {
+    "arquivo": "capa/c2.jpg",
+    "termo": "Plaza Mayor Madrid",
+    "titulo": "File:Windows at Plaza Mayor - Madrid (2).JPG",
+    "autor": "José Luiz",
+    "licenca": "CC BY-SA 3.0",
+    "licenca_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "credito": "Foto: José Luiz / Wikimedia Commons, CC BY-SA 3.0",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Windows_at_Plaza_Mayor_-_Madrid_(2).JPG",
+    "largura": 5184,
+    "altura": 3456
+   },
+   {
+    "arquivo": "capa/c3.jpg",
+    "termo": "Plaza Mayor Madrid",
+    "titulo": "File:Felipe III - Plaza Mayor de Madrid - 01.jpg",
+    "autor": "Carlos Delgado",
+    "licenca": "CC BY-SA 3.0",
+    "licenca_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "credito": "Foto: Carlos Delgado / Wikimedia Commons, CC BY-SA 3.0",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Felipe_III_-_Plaza_Mayor_de_Madrid_-_01.jpg",
+    "largura": 2250,
+    "altura": 3000
+   }
+  ]
+ }
+}

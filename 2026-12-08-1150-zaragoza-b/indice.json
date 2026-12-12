@@ -1,0 +1,108 @@
+{
+ "status": "ok",
+ "gerado_em": "2026-12-08T10:50:43Z",
+ "total": 8,
+ "erros": [],
+ "lote": "2026-12-08-1150-zaragoza-b",
+ "pedido_sha": "024c0747769698ae",
+ "pastas": {
+  "s3": [
+   {
+    "arquivo": "s3/c1.jpg",
+    "termo": "Torre del Agua Zaragoza Expo 2008",
+    "titulo": "File:Expo-Zaragoza-España17.JPG",
+    "autor": "Diego Delso",
+    "licenca": "CC BY 3.0",
+    "licenca_url": "https://creativecommons.org/licenses/by/3.0",
+    "credito": "Foto: Diego Delso / Wikimedia Commons, CC BY 3.0",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Expo-Zaragoza-Espa%C3%B1a17.JPG",
+    "largura": 2736,
+    "altura": 3648
+   },
+   {
+    "arquivo": "s3/c2.jpg",
+    "termo": "Torre del Agua Zaragoza Expo 2008",
+    "titulo": "File:Torre del agua Zaragoza 250608.JPG",
+    "autor": "Grez",
+    "licenca": "CC BY-SA 3.0",
+    "licenca_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "credito": "Foto: Grez / Wikimedia Commons, CC BY-SA 3.0",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Torre_del_agua_Zaragoza_250608.JPG",
+    "largura": 2448,
+    "altura": 3264
+   },
+   {
+    "arquivo": "s3/c3.jpg",
+    "termo": "Torre del Agua Zaragoza Expo 2008",
+    "titulo": "File:Expo 2008 zaragoza torre del agua.jpg",
+    "autor": "Flickr user sergis blog",
+    "licenca": "CC BY 2.0",
+    "licenca_url": "https://creativecommons.org/licenses/by/2.0",
+    "credito": "Foto: Flickr user sergis blog / Wikimedia Commons, CC BY 2.0",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Expo_2008_zaragoza_torre_del_agua.jpg",
+    "largura": 2000,
+    "altura": 3008
+   },
+   {
+    "arquivo": "s3/c4.jpg",
+    "termo": "Torre del Agua Zaragoza Expo 2008",
+    "titulo": "File:Zaragoza - Recinto Expo 2008, Torre del Agua 04.jpg",
+    "autor": "Zarateman",
+    "licenca": "CC0",
+    "licenca_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "credito": "Foto: Zarateman / Wikimedia Commons, CC0",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Zaragoza_-_Recinto_Expo_2008,_Torre_del_Agua_04.jpg",
+    "largura": 1536,
+    "altura": 2048
+   },
+   {
+    "arquivo": "s3/c5.jpg",
+    "termo": "Torre del Agua Zaragoza Expo 2008",
+    "titulo": "File:Zaragoza - Recinto Expo 2008, Torre del Agua 03.jpg",
+    "autor": "Zarateman",
+    "licenca": "CC0",
+    "licenca_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "credito": "Foto: Zarateman / Wikimedia Commons, CC0",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Zaragoza_-_Recinto_Expo_2008,_Torre_del_Agua_03.jpg",
+    "largura": 1536,
+    "altura": 2048
+   },
+   {
+    "arquivo": "s3/c6.jpg",
+    "termo": "Torre del Agua Zaragoza Expo 2008",
+    "titulo": "File:Zaragoza - Recinto Expo 2008, Torre del Agua 12.jpg",
+    "autor": "Zarateman",
+    "licenca": "CC0",
+    "licenca_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "credito": "Foto: Zarateman / Wikimedia Commons, CC0",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Zaragoza_-_Recinto_Expo_2008,_Torre_del_Agua_12.jpg",
+    "largura": 1536,
+    "altura": 2048
+   },
+   {
+    "arquivo": "s3/c7.jpg",
+    "termo": "Torre del Agua Zaragoza Expo 2008",
+    "titulo": "File:Zaragoza - Recinto Expo 2008, Torre del Agua 02.jpg",
+    "autor": "Zarateman",
+    "licenca": "CC0",
+    "licenca_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "credito": "Foto: Zarateman / Wikimedia Commons, CC0",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Zaragoza_-_Recinto_Expo_2008,_Torre_del_Agua_02.jpg",
+    "largura": 1536,
+    "altura": 2048
+   },
+   {
+    "arquivo": "s3/c8.jpg",
+    "termo": "Torre del Agua Zaragoza Expo 2008",
+    "titulo": "File:Zaragoza - Recinto Expo 2008, Torre del Agua 10.jpg",
+    "autor": "Zarateman",
+    "licenca": "CC0",
+    "licenca_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "credito": "Foto: Zarateman / Wikimedia Commons, CC0",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Zaragoza_-_Recinto_Expo_2008,_Torre_del_Agua_10.jpg",
+    "largura": 1536,
+    "altura": 2048
+   }
+  ]
+ }
+}
