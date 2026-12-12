@@ -1,0 +1,10 @@
+{"lote": "2026-12-12-1150-custo-carro", "n": 8, "pedidos": {
+"capa": ["Autovía España coches tráfico", "Spain motorway traffic cars", "Autopista AP-7 Valencia", "Carretera España coches", "Traffic jam Madrid M-30"],
+"s1": ["Gasolinera España surtidor", "Petrol station Spain pumps", "Estación de servicio Repsol surtidores", "Fuel pump nozzle petrol station", "Gasolinera Cepsa"],
+"s2": ["Car accident damage bumper", "Accidente de tráfico coche dañado", "Dented car bumper", "Car crash minor collision Spain", "Coche siniestrado"],
+"s3": ["Estación ITV España", "ITV inspección técnica de vehículos", "Vehicle inspection station Spain", "ITV Valencia estación", "Inspección técnica vehículos línea"],
+"s4": ["Ayuntamiento de Valencia fachada", "Valencia City Hall", "Casa Consistorial Valencia", "Plaza del Ayuntamiento Valencia edificio"],
+"s5": ["Parquímetro zona azul España", "Parking meter Spain", "Zona ORA Valencia", "Aparcamiento regulado zona azul señal", "Parquímetro Madrid SER"],
+"s6": ["Taller mecánico coche", "Car repair workshop", "Car mechanic garage lift", "Cambio de neumáticos taller", "Auto repair shop engine"],
+"final": ["Valencia street cars Gran Vía", "Calle de Valencia tráfico coches", "Valencia Avenida del Puerto coches", "Coches aparcados calle Valencia", "Valencia traffic street"]
+}}
