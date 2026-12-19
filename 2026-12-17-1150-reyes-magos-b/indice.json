@@ -1,0 +1,232 @@
+{
+ "status": "ok",
+ "gerado_em": "2026-12-17T10:56:54Z",
+ "total": 18,
+ "erros": [],
+ "lote": "2026-12-17-1150-reyes-magos-b",
+ "pedido_sha": "0773e7d3f6d10562",
+ "pastas": {
+  "s1": [
+   {
+    "arquivo": "s1/c1.jpg",
+    "termo": "Belén municipal Reyes Magos",
+    "titulo": "File:Belén municipal de Cartagena (175211).jpg",
+    "autor": "P4K1T0",
+    "licenca": "CC BY-SA 4.0",
+    "licenca_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "credito": "Foto: P4K1T0 / Wikimedia Commons, CC BY-SA 4.0",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Bel%C3%A9n_municipal_de_Cartagena_(175211).jpg",
+    "largura": 4032,
+    "altura": 2268
+   },
+   {
+    "arquivo": "s1/c2.jpg",
+    "termo": "Belén municipal Reyes Magos",
+    "titulo": "File:Belén municipal de Cartagena (20211218 191144).jpg",
+    "autor": "P4K1T0",
+    "licenca": "CC BY-SA 4.0",
+    "licenca_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "credito": "Foto: P4K1T0 / Wikimedia Commons, CC BY-SA 4.0",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Bel%C3%A9n_municipal_de_Cartagena_(20211218_191144).jpg",
+    "largura": 4032,
+    "altura": 2268
+   }
+  ],
+  "s2": [
+   {
+    "arquivo": "s2/c1.jpg",
+    "termo": "Cabalgata de Reyes en Roquetas de Mar",
+    "titulo": "File:Cabalgata de Reyes en Roquetas de Mar (5 enero 2016) 10.jpg",
+    "autor": "Ayuntamiento Roquetas de Mar",
+    "licenca": "Public domain",
+    "licenca_url": "",
+    "credito": "Foto: Ayuntamiento Roquetas de Mar / Wikimedia Commons, Public domain",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Cabalgata_de_Reyes_en_Roquetas_de_Mar_(5_enero_2016)_10.jpg",
+    "largura": 1296,
+    "altura": 864
+   },
+   {
+    "arquivo": "s2/c2.jpg",
+    "termo": "Cabalgata de Reyes en Roquetas de Mar",
+    "titulo": "File:Cabalgata de Reyes en Roquetas de Mar (5 enero 2016) 09.jpg",
+    "autor": "Ayuntamiento Roquetas de Mar",
+    "licenca": "Public domain",
+    "licenca_url": "",
+    "credito": "Foto: Ayuntamiento Roquetas de Mar / Wikimedia Commons, Public domain",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Cabalgata_de_Reyes_en_Roquetas_de_Mar_(5_enero_2016)_09.jpg",
+    "largura": 1200,
+    "altura": 800
+   },
+   {
+    "arquivo": "s2/c3.jpg",
+    "termo": "Cabalgata de Reyes en Roquetas de Mar",
+    "titulo": "File:Cabalgata de Reyes en Roquetas de Mar (5 enero 2016) 07.jpg",
+    "autor": "Ayuntamiento Roquetas de Mar",
+    "licenca": "Public domain",
+    "licenca_url": "",
+    "credito": "Foto: Ayuntamiento Roquetas de Mar / Wikimedia Commons, Public domain",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Cabalgata_de_Reyes_en_Roquetas_de_Mar_(5_enero_2016)_07.jpg",
+    "largura": 1296,
+    "altura": 864
+   },
+   {
+    "arquivo": "s2/c4.jpg",
+    "termo": "Cabalgata de Reyes en Roquetas de Mar",
+    "titulo": "File:Cabalgata de Reyes en Roquetas de Mar (5 enero 2016) 05.jpg",
+    "autor": "Ayuntamiento Roquetas de Mar",
+    "licenca": "Public domain",
+    "licenca_url": "",
+    "credito": "Foto: Ayuntamiento Roquetas de Mar / Wikimedia Commons, Public domain",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Cabalgata_de_Reyes_en_Roquetas_de_Mar_(5_enero_2016)_05.jpg",
+    "largura": 1296,
+    "altura": 864
+   },
+   {
+    "arquivo": "s2/c5.jpg",
+    "termo": "Cabalgata de Reyes en Roquetas de Mar",
+    "titulo": "File:Cabalgata de Reyes en Roquetas de Mar (5 enero 2016) 06.jpg",
+    "autor": "Ayuntamiento Roquetas de Mar",
+    "licenca": "Public domain",
+    "licenca_url": "",
+    "credito": "Foto: Ayuntamiento Roquetas de Mar / Wikimedia Commons, Public domain",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Cabalgata_de_Reyes_en_Roquetas_de_Mar_(5_enero_2016)_06.jpg",
+    "largura": 1296,
+    "altura": 864
+   },
+   {
+    "arquivo": "s2/c6.jpg",
+    "termo": "Cabalgata de Reyes en Roquetas de Mar",
+    "titulo": "File:Cabalgata de Reyes en Roquetas de Mar (5 enero 2016) 13.jpg",
+    "autor": "Ayuntamiento Roquetas de Mar",
+    "licenca": "Public domain",
+    "licenca_url": "",
+    "credito": "Foto: Ayuntamiento Roquetas de Mar / Wikimedia Commons, Public domain",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Cabalgata_de_Reyes_en_Roquetas_de_Mar_(5_enero_2016)_13.jpg",
+    "largura": 5184,
+    "altura": 3456
+   },
+   {
+    "arquivo": "s2/c7.jpg",
+    "termo": "Cabalgata de Reyes en Roquetas de Mar",
+    "titulo": "File:Cabalgata de Reyes en Roquetas de Mar (5 enero 2016) 04.jpg",
+    "autor": "Ayuntamiento Roquetas de Mar",
+    "licenca": "Public domain",
+    "licenca_url": "",
+    "credito": "Foto: Ayuntamiento Roquetas de Mar / Wikimedia Commons, Public domain",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Cabalgata_de_Reyes_en_Roquetas_de_Mar_(5_enero_2016)_04.jpg",
+    "largura": 1296,
+    "altura": 864
+   },
+   {
+    "arquivo": "s2/c8.jpg",
+    "termo": "Cabalgata de Reyes en Roquetas de Mar",
+    "titulo": "File:Cabalgata de Reyes en Roquetas de Mar (5 enero 2016) 11.jpg",
+    "autor": "Ayuntamiento Roquetas de Mar",
+    "licenca": "Public domain",
+    "licenca_url": "",
+    "credito": "Foto: Ayuntamiento Roquetas de Mar / Wikimedia Commons, Public domain",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Cabalgata_de_Reyes_en_Roquetas_de_Mar_(5_enero_2016)_11.jpg",
+    "largura": 1296,
+    "altura": 864
+   }
+  ],
+  "s6": [
+   {
+    "arquivo": "s6/c1.jpg",
+    "termo": "Carbón dulce",
+    "titulo": "File:Dülmen, Kirchspiel, St.-Jakobus-Kirche -- 2015 -- 5524.jpg",
+    "autor": "Dietmar Rabich",
+    "licenca": "CC BY-SA 4.0",
+    "licenca_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "credito": "Foto: Dietmar Rabich / Wikimedia Commons, CC BY-SA 4.0",
+    "pagina": "https://commons.wikimedia.org/wiki/File:D%C3%BClmen,_Kirchspiel,_St.-Jakobus-Kirche_--_2015_--_5524.jpg",
+    "largura": 3592,
+    "altura": 5388
+   },
+   {
+    "arquivo": "s6/c2.jpg",
+    "termo": "Carbón dulce",
+    "titulo": "File:Schloss Fantaisie Tür-20200301-RM-163400.jpg",
+    "autor": "Ermell",
+    "licenca": "CC BY-SA 4.0",
+    "licenca_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "credito": "Foto: Ermell / Wikimedia Commons, CC BY-SA 4.0",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Schloss_Fantaisie_T%C3%BCr-20200301-RM-163400.jpg",
+    "largura": 3888,
+    "altura": 5184
+   },
+   {
+    "arquivo": "s6/c3.jpg",
+    "termo": "Carbón dulce",
+    "titulo": "File:Münster, St.-Lamberti-Kirche, Turm -- 2017 -- 2085.jpg",
+    "autor": "Dietmar Rabich",
+    "licenca": "CC BY-SA 4.0",
+    "licenca_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "credito": "Foto: Dietmar Rabich / Wikimedia Commons, CC BY-SA 4.0",
+    "pagina": "https://commons.wikimedia.org/wiki/File:M%C3%BCnster,_St.-Lamberti-Kirche,_Turm_--_2017_--_2085.jpg",
+    "largura": 3648,
+    "altura": 5472
+   },
+   {
+    "arquivo": "s6/c4.jpg",
+    "termo": "Carbón dulce",
+    "titulo": "File:Bredevoort (NL), Parkbank -- 2016 -- 1397.jpg",
+    "autor": "Dietmar Rabich",
+    "licenca": "CC BY-SA 4.0",
+    "licenca_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "credito": "Foto: Dietmar Rabich / Wikimedia Commons, CC BY-SA 4.0",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Bredevoort_(NL),_Parkbank_--_2016_--_1397.jpg",
+    "largura": 3801,
+    "altura": 3041
+   },
+   {
+    "arquivo": "s6/c5.jpg",
+    "termo": "Carbón dulce",
+    "titulo": "File:Bonn, Alter Friedhof -- 2018 -- 0873.jpg",
+    "autor": "Dietmar Rabich",
+    "licenca": "CC BY-SA 4.0",
+    "licenca_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "credito": "Foto: Dietmar Rabich / Wikimedia Commons, CC BY-SA 4.0",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Bonn,_Alter_Friedhof_--_2018_--_0873.jpg",
+    "largura": 4480,
+    "altura": 6720
+   },
+   {
+    "arquivo": "s6/c6.jpg",
+    "termo": "Carbón dulce",
+    "titulo": "File:Aachen, Dom, Zaun -- 2021 -- 6599.jpg",
+    "autor": "Dietmar Rabich",
+    "licenca": "CC BY-SA 4.0",
+    "licenca_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "credito": "Foto: Dietmar Rabich / Wikimedia Commons, CC BY-SA 4.0",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Aachen,_Dom,_Zaun_--_2021_--_6599.jpg",
+    "largura": 5973,
+    "altura": 4480
+   },
+   {
+    "arquivo": "s6/c7.jpg",
+    "termo": "Carbón dulce",
+    "titulo": "File:Korfu (GR), Korfu, Altstadt -- 2018 -- 1338.jpg",
+    "autor": "Dietmar Rabich",
+    "licenca": "CC BY-SA 4.0",
+    "licenca_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "credito": "Foto: Dietmar Rabich / Wikimedia Commons, CC BY-SA 4.0",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Korfu_(GR),_Korfu,_Altstadt_--_2018_--_1338.jpg",
+    "largura": 4480,
+    "altura": 6720
+   },
+   {
+    "arquivo": "s6/c8.jpg",
+    "termo": "Carbón dulce",
+    "titulo": "File:Luxembourg City Musée national d'histoire et d'art grille en fer forgé.jpg",
+    "autor": "Cayambe",
+    "licenca": "CC BY-SA 3.0",
+    "licenca_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "credito": "Foto: Cayambe / Wikimedia Commons, CC BY-SA 3.0",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Luxembourg_City_Mus%C3%A9e_national_d%27histoire_et_d%27art_grille_en_fer_forg%C3%A9.jpg",
+    "largura": 2833,
+    "altura": 3637
+   }
+  ]
+ }
+}

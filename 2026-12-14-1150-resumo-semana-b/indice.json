@@ -1,0 +1,206 @@
+{
+ "status": "ok",
+ "gerado_em": "2026-12-14T10:55:46Z",
+ "total": 16,
+ "erros": [],
+ "lote": "2026-12-14-1150-resumo-semana-b",
+ "pedido_sha": "e3a7eb2a402cfceb",
+ "pastas": {
+  "s1": [
+   {
+    "arquivo": "s1/c1.jpg",
+    "termo": "Camión carretera España",
+    "titulo": "File:Barbadillo de Herreros - camión de mantenimiento de carreteras.jpg",
+    "autor": "Trastolillo",
+    "licenca": "CC BY-SA 4.0",
+    "licenca_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "credito": "Foto: Trastolillo / Wikimedia Commons, CC BY-SA 4.0",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Barbadillo_de_Herreros_-_cami%C3%B3n_de_mantenimiento_de_carreteras.jpg",
+    "largura": 6036,
+    "altura": 4020
+   },
+   {
+    "arquivo": "s1/c2.jpg",
+    "termo": "Camión carretera España",
+    "titulo": "File:Una camión motobomba de bomberos de bombde la Xunta de Galicia en la carretera Porriño-Gondomar a su paso por Vincios, en una de las zonas incendiadas (37462447490).jpg",
+    "autor": "Contando Estrelas from Vigo, España / Spain",
+    "licenca": "CC BY-SA 2.0",
+    "licenca_url": "https://creativecommons.org/licenses/by-sa/2.0",
+    "credito": "Foto: Contando Estrelas from Vigo, España / Sp / Wikimedia Commons, CC BY-SA 2.0",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Una_cami%C3%B3n_motobomba_de_bomberos_de_bombde_la_Xunta_de_Galicia_en_la_carretera_Porri%C3%B1o-Gondomar_a_su_paso_por_Vincios,_en_una_de_las_zonas_incendiadas_(37462447490).jpg",
+    "largura": 2000,
+    "altura": 1333
+   },
+   {
+    "arquivo": "s1/c3.jpg",
+    "termo": "Camión carretera España",
+    "titulo": "File:20240815 fuego Villela camión de bomberos.jpg",
+    "autor": "Javierme Javier Mediavilla Ezquibela",
+    "licenca": "CC BY 4.0",
+    "licenca_url": "https://creativecommons.org/licenses/by/4.0",
+    "credito": "Foto: Javierme Javier Mediavilla Ezquibela / Wikimedia Commons, CC BY 4.0",
+    "pagina": "https://commons.wikimedia.org/wiki/File:20240815_fuego_Villela_cami%C3%B3n_de_bomberos.jpg",
+    "largura": 2433,
+    "altura": 1595
+   },
+   {
+    "arquivo": "s1/c4.jpg",
+    "termo": "Camión carretera España",
+    "titulo": "File:Arenas-de-San-Pedro-loc.png",
+    "autor": "Asqueladd",
+    "licenca": "CC BY-SA 3.0",
+    "licenca_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "credito": "Foto: Asqueladd / Wikimedia Commons, CC BY-SA 3.0",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Arenas-de-San-Pedro-loc.png",
+    "largura": 2950,
+    "altura": 2725
+   },
+   {
+    "arquivo": "s1/c5.jpg",
+    "termo": "Camión carretera España",
+    "titulo": "File:Tenochtitlán, 1521 WDL503.png",
+    "autor": "autor desconhecido",
+    "licenca": "Public domain",
+    "licenca_url": "",
+    "credito": "Foto: autor desconhecido / Wikimedia Commons, Public domain",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Tenochtitl%C3%A1n,_1521_WDL503.png",
+    "largura": 1498,
+    "altura": 1024
+   },
+   {
+    "arquivo": "s1/c6.jpg",
+    "termo": "Transporte de mercancías por carretera",
+    "titulo": "File:Camión cisterna Volvo de YPF para transporte de combustibles en Argentina.jpg",
+    "autor": "Horacio Cambeiro",
+    "licenca": "CC BY-SA 3.0",
+    "licenca_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "credito": "Foto: Horacio Cambeiro / Wikimedia Commons, CC BY-SA 3.0",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Cami%C3%B3n_cisterna_Volvo_de_YPF_para_transporte_de_combustibles_en_Argentina.jpg",
+    "largura": 4000,
+    "altura": 2317
+   },
+   {
+    "arquivo": "s1/c7.jpg",
+    "termo": "Transporte de mercancías por carretera",
+    "titulo": "File:2013 06 28 Bilbao convenio de mercancias.jpg",
+    "autor": "Javierme Javier Mediavilla Ezquibela",
+    "licenca": "CC BY 3.0",
+    "licenca_url": "https://creativecommons.org/licenses/by/3.0",
+    "credito": "Foto: Javierme Javier Mediavilla Ezquibela / Wikimedia Commons, CC BY 3.0",
+    "pagina": "https://commons.wikimedia.org/wiki/File:2013_06_28_Bilbao_convenio_de_mercancias.jpg",
+    "largura": 3944,
+    "altura": 2332
+   },
+   {
+    "arquivo": "s1/c8.jpg",
+    "termo": "Transporte de mercancías por carretera",
+    "titulo": "File:Carretera entre La Primavera y Puerto Carreño, Vichada.jpg",
+    "autor": "Seryoanroes",
+    "licenca": "CC BY-SA 4.0",
+    "licenca_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "credito": "Foto: Seryoanroes / Wikimedia Commons, CC BY-SA 4.0",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Carretera_entre_La_Primavera_y_Puerto_Carre%C3%B1o,_Vichada.jpg",
+    "largura": 5152,
+    "altura": 3864
+   }
+  ],
+  "s4": [
+   {
+    "arquivo": "s4/c1.jpg",
+    "termo": "Fog fields Spain",
+    "titulo": "File:Snow-covered Quebec City skyline in fog.jpg",
+    "autor": "Wilfredo Rodríguez (Wilfredor)",
+    "licenca": "CC0",
+    "licenca_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "credito": "Foto: Wilfredo Rodríguez (Wilfredor) / Wikimedia Commons, CC0",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Snow-covered_Quebec_City_skyline_in_fog.jpg",
+    "largura": 7896,
+    "altura": 5264
+   },
+   {
+    "arquivo": "s4/c2.jpg",
+    "termo": "Fog fields Spain",
+    "titulo": "File:Dülmen, Leuste, Bäume im Nebel -- 2020 -- 5042 (bw).jpg",
+    "autor": "Dietmar Rabich",
+    "licenca": "CC BY-SA 4.0",
+    "licenca_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "credito": "Foto: Dietmar Rabich / Wikimedia Commons, CC BY-SA 4.0",
+    "pagina": "https://commons.wikimedia.org/wiki/File:D%C3%BClmen,_Leuste,_B%C3%A4ume_im_Nebel_--_2020_--_5042_(bw).jpg",
+    "largura": 6447,
+    "altura": 4298
+   },
+   {
+    "arquivo": "s4/c3.jpg",
+    "termo": "Fog fields Spain",
+    "titulo": "File:Fog in Águilas, Spain.jpg",
+    "autor": "HunTeR",
+    "licenca": "CC BY-SA 3.0",
+    "licenca_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "credito": "Foto: HunTeR / Wikimedia Commons, CC BY-SA 3.0",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Fog_in_%C3%81guilas,_Spain.jpg",
+    "largura": 3200,
+    "altura": 2400
+   },
+   {
+    "arquivo": "s4/c4.jpg",
+    "termo": "Fog fields Spain",
+    "titulo": "File:Dülmen, Merfeld, Dülmener Wildpferde in der Wildbahn -- 2016 -- 4740.jpg",
+    "autor": "Dietmar Rabich",
+    "licenca": "CC BY-SA 4.0",
+    "licenca_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "credito": "Foto: Dietmar Rabich / Wikimedia Commons, CC BY-SA 4.0",
+    "pagina": "https://commons.wikimedia.org/wiki/File:D%C3%BClmen,_Merfeld,_D%C3%BClmener_Wildpferde_in_der_Wildbahn_--_2016_--_4740.jpg",
+    "largura": 4866,
+    "altura": 3244
+   },
+   {
+    "arquivo": "s4/c5.jpg",
+    "termo": "Fog fields Spain",
+    "titulo": "File:Dülmen, Merfeld, Dülmener Wildpferde in der Wildbahn -- 2016 -- 4201.jpg",
+    "autor": "Dietmar Rabich",
+    "licenca": "CC BY-SA 4.0",
+    "licenca_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "credito": "Foto: Dietmar Rabich / Wikimedia Commons, CC BY-SA 4.0",
+    "pagina": "https://commons.wikimedia.org/wiki/File:D%C3%BClmen,_Merfeld,_D%C3%BClmener_Wildpferde_in_der_Wildbahn_--_2016_--_4201.jpg",
+    "largura": 5280,
+    "altura": 3520
+   },
+   {
+    "arquivo": "s4/c6.jpg",
+    "termo": "Fog fields Spain",
+    "titulo": "File:Dülmen, Kirchspiel, Erdbeerfeld -- 2015 -- 6492-6.jpg",
+    "autor": "Dietmar Rabich",
+    "licenca": "CC BY-SA 4.0",
+    "licenca_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "credito": "Foto: Dietmar Rabich / Wikimedia Commons, CC BY-SA 4.0",
+    "pagina": "https://commons.wikimedia.org/wiki/File:D%C3%BClmen,_Kirchspiel,_Erdbeerfeld_--_2015_--_6492-6.jpg",
+    "largura": 5496,
+    "altura": 3664
+   },
+   {
+    "arquivo": "s4/c7.jpg",
+    "termo": "Fog fields Spain",
+    "titulo": "File:Dülmen, Kirchspiel, Börnste, Felder und Bäume -- 2017 -- 3238.jpg",
+    "autor": "Dietmar Rabich",
+    "licenca": "CC BY-SA 4.0",
+    "licenca_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "credito": "Foto: Dietmar Rabich / Wikimedia Commons, CC BY-SA 4.0",
+    "pagina": "https://commons.wikimedia.org/wiki/File:D%C3%BClmen,_Kirchspiel,_B%C3%B6rnste,_Felder_und_B%C3%A4ume_--_2017_--_3238.jpg",
+    "largura": 5076,
+    "altura": 3384
+   },
+   {
+    "arquivo": "s4/c8.jpg",
+    "termo": "Fog fields Spain",
+    "titulo": "File:Badaia - Vistas con niebla -BT- 01.jpg",
+    "autor": "Basotxerri",
+    "licenca": "CC BY-SA 4.0",
+    "licenca_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "credito": "Foto: Basotxerri / Wikimedia Commons, CC BY-SA 4.0",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Badaia_-_Vistas_con_niebla_-BT-_01.jpg",
+    "largura": 3432,
+    "altura": 4571
+   }
+  ]
+ }
+}

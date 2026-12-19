@@ -1,0 +1,108 @@
+{
+ "status": "ok",
+ "gerado_em": "2026-12-18T10:55:58Z",
+ "total": 8,
+ "erros": [],
+ "lote": "2026-12-18-1150-bate-volta-madrid-b",
+ "pedido_sha": "8c18e2507fb29349",
+ "pastas": {
+  "capa": [
+   {
+    "arquivo": "capa/c1.jpg",
+    "termo": "Toledo skyline",
+    "titulo": "File:Toledo Skyline Panorama, Spain - Dec 2006.jpg",
+    "autor": "Diliff",
+    "licenca": "CC BY 2.5",
+    "licenca_url": "https://creativecommons.org/licenses/by/2.5",
+    "credito": "Foto: Diliff / Wikimedia Commons, CC BY 2.5",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Toledo_Skyline_Panorama,_Spain_-_Dec_2006.jpg",
+    "largura": 4215,
+    "altura": 2002
+   },
+   {
+    "arquivo": "capa/c2.jpg",
+    "termo": "Toledo skyline",
+    "titulo": "File:Toledo Skyline Panorama, Spain - Dec 2006 edit.jpg",
+    "autor": "Diliff",
+    "licenca": "CC BY 2.5",
+    "licenca_url": "https://creativecommons.org/licenses/by/2.5",
+    "credito": "Foto: Diliff / Wikimedia Commons, CC BY 2.5",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Toledo_Skyline_Panorama,_Spain_-_Dec_2006_edit.jpg",
+    "largura": 4748,
+    "altura": 2072
+   },
+   {
+    "arquivo": "capa/c3.jpg",
+    "termo": "Toledo skyline",
+    "titulo": "File:Toledo Ohio skyline at night.jpg",
+    "autor": "NorthernMagnolia",
+    "licenca": "CC BY-SA 3.0",
+    "licenca_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "credito": "Foto: NorthernMagnolia / Wikimedia Commons, CC BY-SA 3.0",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Toledo_Ohio_skyline_at_night.jpg",
+    "largura": 1200,
+    "altura": 375
+   },
+   {
+    "arquivo": "capa/c4.jpg",
+    "termo": "Toledo skyline",
+    "titulo": "File:Toledo Ohio skyline evening.jpg",
+    "autor": "NorthernMagnolia",
+    "licenca": "CC BY-SA 3.0",
+    "licenca_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "credito": "Foto: NorthernMagnolia / Wikimedia Commons, CC BY-SA 3.0",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Toledo_Ohio_skyline_evening.jpg",
+    "largura": 1440,
+    "altura": 354
+   },
+   {
+    "arquivo": "capa/c5.jpg",
+    "termo": "Toledo skyline",
+    "titulo": "File:Toledo Skyline (4280718845).jpg",
+    "autor": "Weldon Kennedy from London, UK",
+    "licenca": "CC BY 2.0",
+    "licenca_url": "https://creativecommons.org/licenses/by/2.0",
+    "credito": "Foto: Weldon Kennedy from London, UK / Wikimedia Commons, CC BY 2.0",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Toledo_Skyline_(4280718845).jpg",
+    "largura": 3456,
+    "altura": 2304
+   },
+   {
+    "arquivo": "capa/c6.jpg",
+    "termo": "Toledo skyline",
+    "titulo": "File:Toledo skyline on the Maumee River (53867786760) (cropped).jpg",
+    "autor": "Chris Rycroft from Madison, Wisconsin, United States",
+    "licenca": "CC BY 2.0",
+    "licenca_url": "https://creativecommons.org/licenses/by/2.0",
+    "credito": "Foto: Chris Rycroft from Madison, Wisconsin, U / Wikimedia Commons, CC BY 2.0",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Toledo_skyline_on_the_Maumee_River_(53867786760)_(cropped).jpg",
+    "largura": 13955,
+    "altura": 4652
+   },
+   {
+    "arquivo": "capa/c7.jpg",
+    "termo": "Toledo skyline",
+    "titulo": "File:Toledo, Ohio Skyline, July 2022.jpg",
+    "autor": "MrJacon000",
+    "licenca": "CC BY-SA 4.0",
+    "licenca_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "credito": "Foto: MrJacon000 / Wikimedia Commons, CC BY-SA 4.0",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Toledo,_Ohio_Skyline,_July_2022.jpg",
+    "largura": 4896,
+    "altura": 1461
+   },
+   {
+    "arquivo": "capa/c8.jpg",
+    "termo": "Toledo skyline",
+    "titulo": "File:Toledo skyline on the Maumee River at night (53867621933).jpg",
+    "autor": "Chris Rycroft from Madison, Wisconsin, United States",
+    "licenca": "CC BY 2.0",
+    "licenca_url": "https://creativecommons.org/licenses/by/2.0",
+    "credito": "Foto: Chris Rycroft from Madison, Wisconsin, U / Wikimedia Commons, CC BY 2.0",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Toledo_skyline_on_the_Maumee_River_at_night_(53867621933).jpg",
+    "largura": 12721,
+    "altura": 5006
+   }
+  ]
+ }
+}
