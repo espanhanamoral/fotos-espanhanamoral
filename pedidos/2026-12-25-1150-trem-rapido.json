@@ -1,0 +1,10 @@
+{"lote": "2026-12-25-1150-trem-rapido", "n": 8, "pedidos": {
+"capa": ["AVE high speed train Spain landscape", "Renfe Class 103 AVE", "Tren de alta velocidad España viaducto", "AVE S-112 Renfe", "High-speed rail Spain train"],
+"s1": ["Renfe AVE S-103", "Renfe Class 103 Madrid", "AVE Serie 103", "Renfe AVE S-100", "Renfe AVE train station platform"],
+"s2": ["Avlo Renfe", "Renfe Avlo train", "Avlo S-106", "Renfe Class 106 Avril Avlo", "Avlo tren low cost"],
+"s3": ["Ouigo España", "Ouigo Spain train", "Ouigo Euroduplex Madrid", "Ouigo tren Madrid Atocha", "Ouigo Spain double decker"],
+"s4": ["iryo train", "Iryo Frecciarossa 1000 España", "ETR 1000 iryo", "Iryo tren Madrid", "Iryo Zefiro 1000 Spain"],
+"s5": ["Estación de Barcelona Sants", "Barcelona Sants railway station", "Barcelona Sants andenes alta velocidad", "Estació de Sants exterior"],
+"s6": ["Estación Valencia Joaquín Sorolla", "Valencia Joaquín Sorolla railway station", "València Joaquín Sorolla andenes", "Estación Joaquín Sorolla AVE"],
+"final": ["Madrid Puerta de Atocha estación alta velocidad", "Madrid Atocha railway station", "Estación de Atocha jardín tropical", "Madrid Atocha AVE trains platform"]
+}}
