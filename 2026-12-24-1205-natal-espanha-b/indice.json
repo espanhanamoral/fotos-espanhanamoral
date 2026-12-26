@@ -1,0 +1,37 @@
+{
+ "status": "ok",
+ "gerado_em": "2026-12-24T10:55:42Z",
+ "total": 2,
+ "erros": [],
+ "lote": "2026-12-24-1205-natal-espanha-b",
+ "pedido_sha": "bfe558533d7c46bf",
+ "pastas": {
+  "s1": [
+   {
+    "arquivo": "s1/c1.jpg",
+    "termo": "Lotería de Navidad cola",
+    "titulo": "File:Madrid - Lotería Navidad - 141203 110431.jpg",
+    "autor": "Barcex",
+    "licenca": "CC BY-SA 3.0",
+    "licenca_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "credito": "Foto: Barcex / Wikimedia Commons, CC BY-SA 3.0",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Madrid_-_Loter%C3%ADa_Navidad_-_141203_110431.jpg",
+    "largura": 5332,
+    "altura": 3555
+   },
+   {
+    "arquivo": "s1/c2.jpg",
+    "termo": "Lotería de Navidad cola",
+    "titulo": "File:Cuento de Navidad (8300625021).jpg",
+    "autor": "jacinta lluch valero from madrid * barcelona...., (España-Spain)",
+    "licenca": "CC BY-SA 2.0",
+    "licenca_url": "https://creativecommons.org/licenses/by-sa/2.0",
+    "credito": "Foto: jacinta lluch valero from madrid * barce / Wikimedia Commons, CC BY-SA 2.0",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Cuento_de_Navidad_(8300625021).jpg",
+    "largura": 3648,
+    "altura": 2736
+   }
+  ],
+  "s2": []
+ }
+}

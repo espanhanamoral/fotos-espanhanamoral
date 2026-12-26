@@ -1,0 +1,244 @@
+{
+ "status": "ok",
+ "gerado_em": "2026-12-25T10:56:00Z",
+ "total": 19,
+ "erros": [],
+ "lote": "2026-12-25-1150-trem-rapido-b",
+ "pedido_sha": "4f243062892b08a3",
+ "pastas": {
+  "capa": [
+   {
+    "arquivo": "capa/c1.jpg",
+    "termo": "Alta velocidad Madrid Sevilla tren",
+    "titulo": "File:AVE en Sevilla, en la estación de Santa Justa, tren Serie 100 de Renfe.JPG",
+    "autor": "CARLOS TEIXIDOR CADENAS",
+    "licenca": "CC BY-SA 4.0",
+    "licenca_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "credito": "Foto: CARLOS TEIXIDOR CADENAS / Wikimedia Commons, CC BY-SA 4.0",
+    "pagina": "https://commons.wikimedia.org/wiki/File:AVE_en_Sevilla,_en_la_estaci%C3%B3n_de_Santa_Justa,_tren_Serie_100_de_Renfe.JPG",
+    "largura": 4896,
+    "altura": 3672
+   },
+   {
+    "arquivo": "capa/c2.jpg",
+    "termo": "Alta velocidad Madrid Sevilla tren",
+    "titulo": "File:RENFE Class 103 Vinaixa.jpg",
+    "autor": "Kabelleger / David Gubler (http://www.bahnbilder.ch)",
+    "licenca": "CC BY-SA 3.0",
+    "licenca_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "credito": "Foto: Kabelleger / David Gubler (http://www.ba / Wikimedia Commons, CC BY-SA 3.0",
+    "pagina": "https://commons.wikimedia.org/wiki/File:RENFE_Class_103_Vinaixa.jpg",
+    "largura": 5497,
+    "altura": 3393
+   },
+   {
+    "arquivo": "capa/c3.jpg",
+    "termo": "Alta velocidad Madrid Sevilla tren",
+    "titulo": "File:AVE (48717955903).jpg",
+    "autor": "Miguel Angel Masegosa Martínez",
+    "licenca": "CC BY 2.0",
+    "licenca_url": "https://creativecommons.org/licenses/by/2.0",
+    "credito": "Foto: Miguel Angel Masegosa Martínez / Wikimedia Commons, CC BY 2.0",
+    "pagina": "https://commons.wikimedia.org/wiki/File:AVE_(48717955903).jpg",
+    "largura": 2048,
+    "altura": 1280
+   }
+  ],
+  "s1": [
+   {
+    "arquivo": "s1/c1.jpg",
+    "termo": "Renfe 103 Barcelona Sants",
+    "titulo": "File:Renfe AVE Siemens Velaro at Barcelona Sants (53297763629).jpg",
+    "autor": "Jon Worth from Germany",
+    "licenca": "CC BY 2.0",
+    "licenca_url": "https://creativecommons.org/licenses/by/2.0",
+    "credito": "Foto: Jon Worth from Germany / Wikimedia Commons, CC BY 2.0",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Renfe_AVE_Siemens_Velaro_at_Barcelona_Sants_(53297763629).jpg",
+    "largura": 1280,
+    "altura": 960
+   },
+   {
+    "arquivo": "s1/c2.jpg",
+    "termo": "Renfe 103 Barcelona Sants",
+    "titulo": "File:202201 Renfe S-103-607 as AVE3172 at Barcelona-Sants.jpg",
+    "autor": "MNXANL",
+    "licenca": "CC BY-SA 4.0",
+    "licenca_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "credito": "Foto: MNXANL / Wikimedia Commons, CC BY-SA 4.0",
+    "pagina": "https://commons.wikimedia.org/wiki/File:202201_Renfe_S-103-607_as_AVE3172_at_Barcelona-Sants.jpg",
+    "largura": 3941,
+    "altura": 2955
+   },
+   {
+    "arquivo": "s1/c3.jpg",
+    "termo": "Renfe 103 Barcelona Sants",
+    "titulo": "File:S03 281 Bf Barcelona Sants, 9 103 617.jpg",
+    "autor": "Falk2",
+    "licenca": "CC BY-SA 4.0",
+    "licenca_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "credito": "Foto: Falk2 / Wikimedia Commons, CC BY-SA 4.0",
+    "pagina": "https://commons.wikimedia.org/wiki/File:S03_281_Bf_Barcelona_Sants,_9_103_617.jpg",
+    "largura": 3984,
+    "altura": 2656
+   },
+   {
+    "arquivo": "s1/c4.jpg",
+    "termo": "Renfe 103 Barcelona Sants",
+    "titulo": "File:S03 280 Bf Barcelona Sants, 9 103 617.jpg",
+    "autor": "Falk2",
+    "licenca": "CC BY-SA 4.0",
+    "licenca_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "credito": "Foto: Falk2 / Wikimedia Commons, CC BY-SA 4.0",
+    "pagina": "https://commons.wikimedia.org/wiki/File:S03_280_Bf_Barcelona_Sants,_9_103_617.jpg",
+    "largura": 3984,
+    "altura": 2656
+   },
+   {
+    "arquivo": "s1/c5.jpg",
+    "termo": "Renfe 103 Barcelona Sants",
+    "titulo": "File:Barcelona Sants TGV and AVE 2018.jpg",
+    "autor": "Smiley.toerist",
+    "licenca": "CC BY-SA 4.0",
+    "licenca_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "credito": "Foto: Smiley.toerist / Wikimedia Commons, CC BY-SA 4.0",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Barcelona_Sants_TGV_and_AVE_2018.jpg",
+    "largura": 3648,
+    "altura": 2736
+   },
+   {
+    "arquivo": "s1/c6.jpg",
+    "termo": "Renfe 103 Barcelona Sants",
+    "titulo": "File:Barcelona Sants 12 49 04 081000.jpeg",
+    "autor": "Robot8A",
+    "licenca": "CC BY-SA 4.0",
+    "licenca_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "credito": "Foto: Robot8A / Wikimedia Commons, CC BY-SA 4.0",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Barcelona_Sants_12_49_04_081000.jpeg",
+    "largura": 4032,
+    "altura": 3024
+   },
+   {
+    "arquivo": "s1/c7.jpg",
+    "termo": "Renfe 103 Barcelona Sants",
+    "titulo": "File:Renfe AVE S103 00 27 28 424000.jpeg",
+    "autor": "Robot8A",
+    "licenca": "CC BY-SA 4.0",
+    "licenca_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "credito": "Foto: Robot8A / Wikimedia Commons, CC BY-SA 4.0",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Renfe_AVE_S103_00_27_28_424000.jpeg",
+    "largura": 4032,
+    "altura": 3024
+   },
+   {
+    "arquivo": "s1/c8.jpg",
+    "termo": "Renfe 103 Barcelona Sants",
+    "titulo": "File:Renfe AVE S103 00 27 24 760000.jpeg",
+    "autor": "Robot8A",
+    "licenca": "CC BY-SA 4.0",
+    "licenca_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "credito": "Foto: Robot8A / Wikimedia Commons, CC BY-SA 4.0",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Renfe_AVE_S103_00_27_24_760000.jpeg",
+    "largura": 2160,
+    "altura": 3840
+   }
+  ],
+  "s5": [
+   {
+    "arquivo": "s5/c1.jpg",
+    "termo": "Barcelona Sants",
+    "titulo": "File:Parc L'Espanya Industrial, Barcelona (P1170731).jpg",
+    "autor": "Matti Blume",
+    "licenca": "CC BY-SA 4.0",
+    "licenca_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.en",
+    "credito": "Foto: Matti Blume / Wikimedia Commons, CC BY-SA 4.0",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Parc_L%27Espanya_Industrial,_Barcelona_(P1170731).jpg",
+    "largura": 3456,
+    "altura": 4608
+   },
+   {
+    "arquivo": "s5/c2.jpg",
+    "termo": "Barcelona Sants",
+    "titulo": "File:Hostafrancs, Barcelona (P1170584).jpg",
+    "autor": "Matti Blume",
+    "licenca": "CC BY-SA 4.0",
+    "licenca_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.en",
+    "credito": "Foto: Matti Blume / Wikimedia Commons, CC BY-SA 4.0",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Hostafrancs,_Barcelona_(P1170584).jpg",
+    "largura": 4608,
+    "altura": 2592
+   },
+   {
+    "arquivo": "s5/c3.jpg",
+    "termo": "Barcelona Sants",
+    "titulo": "File:Barcelona Sants concourse.png",
+    "autor": "Mattsjc",
+    "licenca": "CC BY-SA 4.0",
+    "licenca_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "credito": "Foto: Mattsjc / Wikimedia Commons, CC BY-SA 4.0",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Barcelona_Sants_concourse.png",
+    "largura": 4032,
+    "altura": 3024
+   },
+   {
+    "arquivo": "s5/c4.jpg",
+    "termo": "Barcelona Sants",
+    "titulo": "File:Barcelona-Sants train station and parking full of taxis,Spain.jpg",
+    "autor": "Делфина",
+    "licenca": "CC0",
+    "licenca_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "credito": "Foto: Делфина / Wikimedia Commons, CC0",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Barcelona-Sants_train_station_and_parking_full_of_taxis,Spain.jpg",
+    "largura": 3072,
+    "altura": 2304
+   },
+   {
+    "arquivo": "s5/c5.jpg",
+    "termo": "Barcelona Sants",
+    "titulo": "File:Sants-Montjuic, Barcelona (P1170720-RR).jpg",
+    "autor": "Matti Blume",
+    "licenca": "CC BY-SA 4.0",
+    "licenca_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.en",
+    "credito": "Foto: Matti Blume / Wikimedia Commons, CC BY-SA 4.0",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Sants-Montjuic,_Barcelona_(P1170720-RR).jpg",
+    "largura": 4498,
+    "altura": 2999
+   },
+   {
+    "arquivo": "s5/c6.jpg",
+    "termo": "Barcelona Sants",
+    "titulo": "File:Gleishalle Barcelona Sants 3.jpg",
+    "autor": "MaxEmanuel",
+    "licenca": "CC0",
+    "licenca_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "credito": "Foto: MaxEmanuel / Wikimedia Commons, CC0",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Gleishalle_Barcelona_Sants_3.jpg",
+    "largura": 4496,
+    "altura": 3376
+   },
+   {
+    "arquivo": "s5/c7.jpg",
+    "termo": "Barcelona Sants",
+    "titulo": "File:Gleishalle Barcelona Sants 2.jpg",
+    "autor": "MaxEmanuel",
+    "licenca": "CC0",
+    "licenca_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "credito": "Foto: MaxEmanuel / Wikimedia Commons, CC0",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Gleishalle_Barcelona_Sants_2.jpg",
+    "largura": 4496,
+    "altura": 3376
+   },
+   {
+    "arquivo": "s5/c8.jpg",
+    "termo": "Barcelona Sants",
+    "titulo": "File:Barcelona Sants 2021 6.jpg",
+    "autor": "Smiley.toerist",
+    "licenca": "CC BY-SA 4.0",
+    "licenca_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "credito": "Foto: Smiley.toerist / Wikimedia Commons, CC BY-SA 4.0",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Barcelona_Sants_2021_6.jpg",
+    "largura": 5472,
+    "altura": 3648
+   }
+  ]
+ }
+}

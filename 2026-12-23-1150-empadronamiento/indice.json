@@ -1,0 +1,212 @@
+{
+ "status": "ok",
+ "gerado_em": "2026-12-23T10:54:13Z",
+ "total": 16,
+ "erros": [],
+ "lote": "2026-12-23-1150-empadronamiento",
+ "pedido_sha": "f744e9534f17d9ab",
+ "pastas": {
+  "capa": [],
+  "s1": [
+   {
+    "arquivo": "s1/c1.jpg",
+    "termo": "Plaza del Ayuntamiento Valencia",
+    "titulo": "File:Plaza del Ayuntamiento de Valencia.JPG",
+    "autor": "Demiannnn",
+    "licenca": "CC BY-SA 2.5",
+    "licenca_url": "https://creativecommons.org/licenses/by-sa/2.5",
+    "credito": "Foto: Demiannnn / Wikimedia Commons, CC BY-SA 2.5",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Plaza_del_Ayuntamiento_de_Valencia.JPG",
+    "largura": 1600,
+    "altura": 1200
+   },
+   {
+    "arquivo": "s1/c2.jpg",
+    "termo": "Plaza del Ayuntamiento Valencia",
+    "titulo": "File:Valencia- Plaza del Ayuntamiento (25311977285).jpg",
+    "autor": "Jorge Franganillo from Barcelona, Spain",
+    "licenca": "CC BY 2.0",
+    "licenca_url": "https://creativecommons.org/licenses/by/2.0",
+    "credito": "Foto: Jorge Franganillo from Barcelona, Spain / Wikimedia Commons, CC BY 2.0",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Valencia-_Plaza_del_Ayuntamiento_(25311977285).jpg",
+    "largura": 1950,
+    "altura": 1300
+   },
+   {
+    "arquivo": "s1/c3.jpg",
+    "termo": "Plaza del Ayuntamiento Valencia",
+    "titulo": "File:Edificio de Correos y Telégrafos, Valencia, España, 2014-06-30, DD 130-132 HDR.JPG",
+    "autor": "Diego Delso",
+    "licenca": "CC BY-SA 4.0",
+    "licenca_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "credito": "Foto: Diego Delso / Wikimedia Commons, CC BY-SA 4.0",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Edificio_de_Correos_y_Tel%C3%A9grafos,_Valencia,_Espa%C3%B1a,_2014-06-30,_DD_130-132_HDR.JPG",
+    "largura": 2661,
+    "altura": 2341
+   },
+   {
+    "arquivo": "s1/c4.jpg",
+    "termo": "Plaza del Ayuntamiento Valencia",
+    "titulo": "File:Falla Plaza del Ayuntamiento (Valencia).jpg",
+    "autor": "Julián Monrabal",
+    "licenca": "CC0",
+    "licenca_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "credito": "Foto: Julián Monrabal / Wikimedia Commons, CC0",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Falla_Plaza_del_Ayuntamiento_(Valencia).jpg",
+    "largura": 5032,
+    "altura": 3522
+   },
+   {
+    "arquivo": "s1/c5.jpg",
+    "termo": "Plaza del Ayuntamiento Valencia",
+    "titulo": "File:Plaza del Ayuntamiento - panoramio (8).jpg",
+    "autor": "Jorge Franganillo",
+    "licenca": "CC BY 3.0",
+    "licenca_url": "https://creativecommons.org/licenses/by/3.0",
+    "credito": "Foto: Jorge Franganillo / Wikimedia Commons, CC BY 3.0",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Plaza_del_Ayuntamiento_-_panoramio_(8).jpg",
+    "largura": 1950,
+    "altura": 1300
+   },
+   {
+    "arquivo": "s1/c6.jpg",
+    "termo": "Plaza del Ayuntamiento Valencia",
+    "titulo": "File:Plaza del Ayuntamiento (Valencia).jpg",
+    "autor": "Julián Monrabal",
+    "licenca": "CC0",
+    "licenca_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "credito": "Foto: Julián Monrabal / Wikimedia Commons, CC0",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Plaza_del_Ayuntamiento_(Valencia).jpg",
+    "largura": 4319,
+    "altura": 3239
+   },
+   {
+    "arquivo": "s1/c7.jpg",
+    "termo": "Plaza del Ayuntamiento Valencia",
+    "titulo": "File:Valencia - Plaza del Ayuntamiento 4.jpg",
+    "autor": "Zarateman",
+    "licenca": "CC0",
+    "licenca_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "credito": "Foto: Zarateman / Wikimedia Commons, CC0",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Valencia_-_Plaza_del_Ayuntamiento_4.jpg",
+    "largura": 1536,
+    "altura": 2048
+   },
+   {
+    "arquivo": "s1/c8.jpg",
+    "termo": "Plaza del Ayuntamiento Valencia",
+    "titulo": "File:Valencia - Plaza del Ayuntamiento 8.jpg",
+    "autor": "Zarateman",
+    "licenca": "CC0",
+    "licenca_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "credito": "Foto: Zarateman / Wikimedia Commons, CC0",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Valencia_-_Plaza_del_Ayuntamiento_8.jpg",
+    "largura": 2042,
+    "altura": 1132
+   }
+  ],
+  "s2": [],
+  "s3": [],
+  "s4": [],
+  "s5": [
+   {
+    "arquivo": "s5/c1.jpg",
+    "termo": "Ayuntamiento de Valencia balcon",
+    "titulo": "File:Jaula protectora en el ¨Balcón del Ayuntamiento Mascletá Fallas Valencia 2023 f4.jpg",
+    "autor": "Vicente Mocholi Grau",
+    "licenca": "CC BY-SA 4.0",
+    "licenca_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "credito": "Foto: Vicente Mocholi Grau / Wikimedia Commons, CC BY-SA 4.0",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Jaula_protectora_en_el_%C2%A8Balc%C3%B3n_del_Ayuntamiento_Masclet%C3%A1_Fallas_Valencia_2023_f4.jpg",
+    "largura": 4000,
+    "altura": 3000
+   },
+   {
+    "arquivo": "s5/c2.jpg",
+    "termo": "Ayuntamiento de Valencia balcon",
+    "titulo": "File:Falleras en el balcón del Ayuntamiento de Valencia. Fallas de 2023 03.jpg",
+    "autor": "Dorieo",
+    "licenca": "CC BY-SA 4.0",
+    "licenca_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "credito": "Foto: Dorieo / Wikimedia Commons, CC BY-SA 4.0",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Falleras_en_el_balc%C3%B3n_del_Ayuntamiento_de_Valencia._Fallas_de_2023_03.jpg",
+    "largura": 4000,
+    "altura": 2667
+   },
+   {
+    "arquivo": "s5/c3.jpg",
+    "termo": "Ayuntamiento de Valencia balcon",
+    "titulo": "File:Falleras en el balcón del Ayuntamiento de Valencia. Fallas de 2023 01.jpg",
+    "autor": "Dorieo",
+    "licenca": "CC BY-SA 4.0",
+    "licenca_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "credito": "Foto: Dorieo / Wikimedia Commons, CC BY-SA 4.0",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Falleras_en_el_balc%C3%B3n_del_Ayuntamiento_de_Valencia._Fallas_de_2023_01.jpg",
+    "largura": 4000,
+    "altura": 2667
+   },
+   {
+    "arquivo": "s5/c4.jpg",
+    "termo": "Ayuntamiento de Valencia balcon",
+    "titulo": "File:Falleras en el balcón del Ayuntamiento de Valencia. Fallas de 2023 02.jpg",
+    "autor": "Dorieo",
+    "licenca": "CC BY-SA 4.0",
+    "licenca_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "credito": "Foto: Dorieo / Wikimedia Commons, CC BY-SA 4.0",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Falleras_en_el_balc%C3%B3n_del_Ayuntamiento_de_Valencia._Fallas_de_2023_02.jpg",
+    "largura": 4000,
+    "altura": 2667
+   },
+   {
+    "arquivo": "s5/c5.jpg",
+    "termo": "Ayuntamiento de Valencia balcon",
+    "titulo": "File:Falleras en el balcón del Ayuntamiento de Valencia. Fallas de 2023 04.jpg",
+    "autor": "Dorieo",
+    "licenca": "CC BY-SA 4.0",
+    "licenca_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "credito": "Foto: Dorieo / Wikimedia Commons, CC BY-SA 4.0",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Falleras_en_el_balc%C3%B3n_del_Ayuntamiento_de_Valencia._Fallas_de_2023_04.jpg",
+    "largura": 4000,
+    "altura": 2667
+   },
+   {
+    "arquivo": "s5/c6.jpg",
+    "termo": "Ayuntamiento de Valencia balcon",
+    "titulo": "File:2022-03-18 Mascletà Ayuntamiento - Balcón.jpg",
+    "autor": "Rafa Esteve",
+    "licenca": "CC BY-SA 4.0",
+    "licenca_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "credito": "Foto: Rafa Esteve / Wikimedia Commons, CC BY-SA 4.0",
+    "pagina": "https://commons.wikimedia.org/wiki/File:2022-03-18_Masclet%C3%A0_Ayuntamiento_-_Balc%C3%B3n.jpg",
+    "largura": 5461,
+    "altura": 3641
+   },
+   {
+    "arquivo": "s5/c7.jpg",
+    "termo": "Ayuntamiento de Valencia balcon",
+    "titulo": "File:Mascleta Fallas Valencia 2023 f1.jpg",
+    "autor": "Vicente Mocholi Grau",
+    "licenca": "CC BY-SA 4.0",
+    "licenca_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "credito": "Foto: Vicente Mocholi Grau / Wikimedia Commons, CC BY-SA 4.0",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Mascleta_Fallas_Valencia_2023_f1.jpg",
+    "largura": 4000,
+    "altura": 3000
+   },
+   {
+    "arquivo": "s5/c8.jpg",
+    "termo": "Ayuntamiento de Valencia balcon",
+    "titulo": "File:Mascleta Fallas Valencia 2023 f8.jpg",
+    "autor": "Vicente Mocholi Grau",
+    "licenca": "CC BY-SA 4.0",
+    "licenca_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "credito": "Foto: Vicente Mocholi Grau / Wikimedia Commons, CC BY-SA 4.0",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Mascleta_Fallas_Valencia_2023_f8.jpg",
+    "largura": 4000,
+    "altura": 3000
+   }
+  ],
+  "s6": [],
+  "final": []
+ }
+}

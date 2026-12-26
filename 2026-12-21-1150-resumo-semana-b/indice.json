@@ -1,0 +1,108 @@
+{
+ "status": "ok",
+ "gerado_em": "2026-12-21T10:57:51Z",
+ "total": 8,
+ "erros": [],
+ "lote": "2026-12-21-1150-resumo-semana-b",
+ "pedido_sha": "83e27328851ca398",
+ "pastas": {
+  "s6": [
+   {
+    "arquivo": "s6/c1.jpg",
+    "termo": "Barcelona Nadal llums carrer",
+    "titulo": "File:Barcelona - Llums Nadal 2016 - 05.jpg",
+    "autor": "Jordiferrer",
+    "licenca": "CC BY-SA 4.0",
+    "licenca_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "credito": "Foto: Jordiferrer / Wikimedia Commons, CC BY-SA 4.0",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Barcelona_-_Llums_Nadal_2016_-_05.jpg",
+    "largura": 1944,
+    "altura": 2592
+   },
+   {
+    "arquivo": "s6/c2.jpg",
+    "termo": "Barcelona Nadal llums carrer",
+    "titulo": "File:Barcelona - Llums Nadal 2016 - 26.jpg",
+    "autor": "Jordiferrer",
+    "licenca": "CC BY-SA 4.0",
+    "licenca_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "credito": "Foto: Jordiferrer / Wikimedia Commons, CC BY-SA 4.0",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Barcelona_-_Llums_Nadal_2016_-_26.jpg",
+    "largura": 2592,
+    "altura": 1944
+   },
+   {
+    "arquivo": "s6/c3.jpg",
+    "termo": "Barcelona Nadal llums carrer",
+    "titulo": "File:Barcelona - Llums Nadal 2016 - 19.jpg",
+    "autor": "Jordiferrer",
+    "licenca": "CC BY-SA 4.0",
+    "licenca_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "credito": "Foto: Jordiferrer / Wikimedia Commons, CC BY-SA 4.0",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Barcelona_-_Llums_Nadal_2016_-_19.jpg",
+    "largura": 1944,
+    "altura": 2592
+   },
+   {
+    "arquivo": "s6/c4.jpg",
+    "termo": "Barcelona Nadal llums carrer",
+    "titulo": "File:Barcelona - Llums Nadal 2016 - 15.jpg",
+    "autor": "Jordiferrer",
+    "licenca": "CC BY-SA 4.0",
+    "licenca_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "credito": "Foto: Jordiferrer / Wikimedia Commons, CC BY-SA 4.0",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Barcelona_-_Llums_Nadal_2016_-_15.jpg",
+    "largura": 1944,
+    "altura": 2592
+   },
+   {
+    "arquivo": "s6/c5.jpg",
+    "termo": "Barcelona Nadal llums carrer",
+    "titulo": "File:Barcelona - Llums Nadal 2016 - 27.jpg",
+    "autor": "Jordiferrer",
+    "licenca": "CC BY-SA 4.0",
+    "licenca_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "credito": "Foto: Jordiferrer / Wikimedia Commons, CC BY-SA 4.0",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Barcelona_-_Llums_Nadal_2016_-_27.jpg",
+    "largura": 2592,
+    "altura": 1944
+   },
+   {
+    "arquivo": "s6/c6.jpg",
+    "termo": "Barcelona Nadal llums carrer",
+    "titulo": "File:Barcelona - Llums Nadal 2016 - 20.jpg",
+    "autor": "Jordiferrer",
+    "licenca": "CC BY-SA 4.0",
+    "licenca_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "credito": "Foto: Jordiferrer / Wikimedia Commons, CC BY-SA 4.0",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Barcelona_-_Llums_Nadal_2016_-_20.jpg",
+    "largura": 1944,
+    "altura": 2592
+   },
+   {
+    "arquivo": "s6/c7.jpg",
+    "termo": "Barcelona Nadal llums carrer",
+    "titulo": "File:Barcelona - Llums Nadal 2016 - 14.jpg",
+    "autor": "Jordiferrer",
+    "licenca": "CC BY-SA 4.0",
+    "licenca_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "credito": "Foto: Jordiferrer / Wikimedia Commons, CC BY-SA 4.0",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Barcelona_-_Llums_Nadal_2016_-_14.jpg",
+    "largura": 2592,
+    "altura": 1944
+   },
+   {
+    "arquivo": "s6/c8.jpg",
+    "termo": "Barcelona Nadal llums carrer",
+    "titulo": "File:Barcelona - Llums Nadal 2016 - 23.jpg",
+    "autor": "Jordiferrer",
+    "licenca": "CC BY-SA 4.0",
+    "licenca_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "credito": "Foto: Jordiferrer / Wikimedia Commons, CC BY-SA 4.0",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Barcelona_-_Llums_Nadal_2016_-_23.jpg",
+    "largura": 2592,
+    "altura": 1944
+   }
+  ]
+ }
+}

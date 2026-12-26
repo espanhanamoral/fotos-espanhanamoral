@@ -1,0 +1,108 @@
+{
+ "status": "ok",
+ "gerado_em": "2026-12-21T10:58:57Z",
+ "total": 8,
+ "erros": [],
+ "lote": "2026-12-21-1150-resumo-semana-c",
+ "pedido_sha": "9a4e88fcc4547107",
+ "pastas": {
+  "s5": [
+   {
+    "arquivo": "s5/c1.jpg",
+    "termo": "Malvarrosa beach Valencia",
+    "titulo": "File:Playa de la Malvarrosa (Valencia) 01.jpg",
+    "autor": "Manuel Martín Vicente from Spain",
+    "licenca": "CC BY 2.0",
+    "licenca_url": "https://creativecommons.org/licenses/by/2.0",
+    "credito": "Foto: Manuel Martín Vicente from Spain / Wikimedia Commons, CC BY 2.0",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Playa_de_la_Malvarrosa_(Valencia)_01.jpg",
+    "largura": 2560,
+    "altura": 1920
+   },
+   {
+    "arquivo": "s5/c2.jpg",
+    "termo": "Malvarrosa beach Valencia",
+    "titulo": "File:Malvarrosa Beach, Valencia by night 2019.jpg",
+    "autor": "Katarzyna Chwaleba",
+    "licenca": "CC BY-SA 4.0",
+    "licenca_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "credito": "Foto: Katarzyna Chwaleba / Wikimedia Commons, CC BY-SA 4.0",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Malvarrosa_Beach,_Valencia_by_night_2019.jpg",
+    "largura": 4032,
+    "altura": 3024
+   },
+   {
+    "arquivo": "s5/c3.jpg",
+    "termo": "Malvarrosa beach Valencia",
+    "titulo": "File:Malvarrosa Beach, Valencia, Spain (30358157691).jpg",
+    "autor": "Boris Dzhingarov",
+    "licenca": "CC BY 2.0",
+    "licenca_url": "https://creativecommons.org/licenses/by/2.0",
+    "credito": "Foto: Boris Dzhingarov / Wikimedia Commons, CC BY 2.0",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Malvarrosa_Beach,_Valencia,_Spain_(30358157691).jpg",
+    "largura": 3264,
+    "altura": 1836
+   },
+   {
+    "arquivo": "s5/c4.jpg",
+    "termo": "Malvarrosa beach Valencia",
+    "titulo": "File:Malvarrosa Beach, Valencia, Spain (30327781072).jpg",
+    "autor": "Boris Dzhingarov",
+    "licenca": "CC BY 2.0",
+    "licenca_url": "https://creativecommons.org/licenses/by/2.0",
+    "credito": "Foto: Boris Dzhingarov / Wikimedia Commons, CC BY 2.0",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Malvarrosa_Beach,_Valencia,_Spain_(30327781072).jpg",
+    "largura": 3264,
+    "altura": 1836
+   },
+   {
+    "arquivo": "s5/c5.jpg",
+    "termo": "Malvarrosa beach Valencia",
+    "titulo": "File:Platja de la Malva-rosa 03.JPG",
+    "autor": "Jordiferrer",
+    "licenca": "CC BY-SA 3.0",
+    "licenca_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "credito": "Foto: Jordiferrer / Wikimedia Commons, CC BY-SA 3.0",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Platja_de_la_Malva-rosa_03.JPG",
+    "largura": 2048,
+    "altura": 1536
+   },
+   {
+    "arquivo": "s5/c6.jpg",
+    "termo": "Malvarrosa beach Valencia",
+    "titulo": "File:Malvarrosa beach - panoramio.jpg",
+    "autor": "Jorge Campos Pérez",
+    "licenca": "CC BY-SA 3.0",
+    "licenca_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "credito": "Foto: Jorge Campos Pérez / Wikimedia Commons, CC BY-SA 3.0",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Malvarrosa_beach_-_panoramio.jpg",
+    "largura": 11505,
+    "altura": 1785
+   },
+   {
+    "arquivo": "s5/c7.jpg",
+    "termo": "Malvarrosa beach Valencia",
+    "titulo": "File:Arena 1000 Valencia Beach-handball.jpg",
+    "autor": "Francesc Fort",
+    "licenca": "CC BY-SA 4.0",
+    "licenca_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "credito": "Foto: Francesc Fort / Wikimedia Commons, CC BY-SA 4.0",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Arena_1000_Valencia_Beach-handball.jpg",
+    "largura": 4608,
+    "altura": 3456
+   },
+   {
+    "arquivo": "s5/c8.jpg",
+    "termo": "Malvarrosa beach Valencia",
+    "titulo": "File:Valencia beach 2015.jpg",
+    "autor": "Smiley.toerist",
+    "licenca": "CC BY-SA 4.0",
+    "licenca_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "credito": "Foto: Smiley.toerist / Wikimedia Commons, CC BY-SA 4.0",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Valencia_beach_2015.jpg",
+    "largura": 3840,
+    "altura": 2160
+   }
+  ]
+ }
+}
