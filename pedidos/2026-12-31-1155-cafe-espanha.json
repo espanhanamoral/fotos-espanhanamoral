@@ -1,0 +1,10 @@
+{"lote": "2026-12-31-1155-cafe-espanha", "n": 8, "pedidos": {
+"capa": ["Café cortado barra bar España", "Spanish coffee cup bar counter", "Café con leche taza bar", "Espresso cup saucer bar counter", "Cafetería España barra café"],
+"s1": ["Café solo", "Café solo taza", "Espresso cup saucer", "Espresso coffee cup", "Espresso shot cup"],
+"s2": ["Café cortado", "Cortado coffee", "Cortado coffee glass", "Cortado vaso", "Cortado coffee cup"],
+"s3": ["Café con leche", "Café con leche taza", "Cafe con leche Spain", "Coffee with milk cup", "Latte coffee cup"],
+"s4": ["Café bombón", "Cafe bombon", "Café bombón vaso", "Coffee with condensed milk glass", "Cafe bombon condensed milk"],
+"s5": ["Carajillo", "Carajillo café", "Carajillo coffee", "Carajillo vaso", "Coffee with brandy glass"],
+"s6": ["Café asiático Cartagena", "Asiático café", "Café del tiempo Valencia", "Iced coffee with lemon", "Café con hielo"],
+"final": ["Terraza bar Valencia", "Cafetería terraza España", "Café terrace Spain tables", "Spanish bar terrace chairs", "Terraza cafetería plaza España"]
+}}
