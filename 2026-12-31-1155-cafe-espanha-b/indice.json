@@ -1,0 +1,122 @@
+{
+ "status": "ok",
+ "gerado_em": "2026-12-31T10:55:32Z",
+ "total": 9,
+ "erros": [],
+ "lote": "2026-12-31-1155-cafe-espanha-b",
+ "pedido_sha": "a656f11fb50a748d",
+ "pastas": {
+  "capa": [
+   {
+    "arquivo": "capa/c1.jpg",
+    "termo": "Coffee cups saucers table",
+    "titulo": "File:Lenox china coffee cup and saucer on reading table.jpg",
+    "autor": "Composer3000",
+    "licenca": "CC BY-SA 4.0",
+    "licenca_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "credito": "Foto: Composer3000 / Wikimedia Commons, CC BY-SA 4.0",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Lenox_china_coffee_cup_and_saucer_on_reading_table.jpg",
+    "largura": 3024,
+    "altura": 4032
+   },
+   {
+    "arquivo": "capa/c2.jpg",
+    "termo": "Coffee cups saucers table",
+    "titulo": "File:Miniature silver coffee cup.jpg",
+    "autor": "Mauro Cateb",
+    "licenca": "CC BY-SA 3.0",
+    "licenca_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "credito": "Foto: Mauro Cateb / Wikimedia Commons, CC BY-SA 3.0",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Miniature_silver_coffee_cup.jpg",
+    "largura": 4320,
+    "altura": 3240
+   },
+   {
+    "arquivo": "capa/c3.jpg",
+    "termo": "Coffee cups saucers table",
+    "titulo": "File:Instant coffee in ceramic cup at Pozorišna kafana in Mostar (2026)-bs.jpg",
+    "autor": "Minja Klarić",
+    "licenca": "CC BY-SA 4.0",
+    "licenca_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "credito": "Foto: Minja Klarić / Wikimedia Commons, CC BY-SA 4.0",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Instant_coffee_in_ceramic_cup_at_Pozori%C5%A1na_kafana_in_Mostar_(2026)-bs.jpg",
+    "largura": 2252,
+    "altura": 3406
+   },
+   {
+    "arquivo": "capa/c4.jpg",
+    "termo": "Coffee cups saucers table",
+    "titulo": "File:Coffee and recipe on a table (Unsplash).jpg",
+    "autor": "Brigitte Tohm brigittetohm",
+    "licenca": "CC0",
+    "licenca_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "credito": "Foto: Brigitte Tohm brigittetohm / Wikimedia Commons, CC0",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Coffee_and_recipe_on_a_table_(Unsplash).jpg",
+    "largura": 4128,
+    "altura": 2322
+   },
+   {
+    "arquivo": "capa/c5.jpg",
+    "termo": "Coffee cups saucers table",
+    "titulo": "File:Coffee cup on checkered tablecloth in outdoor cafe in Mostar (2026)-bs.jpg",
+    "autor": "Minja Klarić",
+    "licenca": "CC BY-SA 4.0",
+    "licenca_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "credito": "Foto: Minja Klarić / Wikimedia Commons, CC BY-SA 4.0",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Coffee_cup_on_checkered_tablecloth_in_outdoor_cafe_in_Mostar_(2026)-bs.jpg",
+    "largura": 1350,
+    "altura": 1800
+   },
+   {
+    "arquivo": "capa/c6.jpg",
+    "termo": "Coffee cups saucers table",
+    "titulo": "File:Club Big Breakfast, The Coffee Club Riverton, 2026 (01).jpg",
+    "autor": "Bahnfrend",
+    "licenca": "CC BY-SA 4.0",
+    "licenca_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "credito": "Foto: Bahnfrend / Wikimedia Commons, CC BY-SA 4.0",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Club_Big_Breakfast,_The_Coffee_Club_Riverton,_2026_(01).jpg",
+    "largura": 3056,
+    "altura": 3056
+   },
+   {
+    "arquivo": "capa/c7.jpg",
+    "termo": "Coffee cups saucers table",
+    "titulo": "File:Time for coffee (34942660482).jpg",
+    "autor": "Susanne Nilsson",
+    "licenca": "CC BY-SA 2.0",
+    "licenca_url": "https://creativecommons.org/licenses/by-sa/2.0",
+    "credito": "Foto: Susanne Nilsson / Wikimedia Commons, CC BY-SA 2.0",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Time_for_coffee_(34942660482).jpg",
+    "largura": 5752,
+    "altura": 3835
+   },
+   {
+    "arquivo": "capa/c8.jpg",
+    "termo": "Coffee cups saucers table",
+    "titulo": "File:Time for coffee (34297193823).jpg",
+    "autor": "Susanne Nilsson",
+    "licenca": "CC BY-SA 2.0",
+    "licenca_url": "https://creativecommons.org/licenses/by-sa/2.0",
+    "credito": "Foto: Susanne Nilsson / Wikimedia Commons, CC BY-SA 2.0",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Time_for_coffee_(34297193823).jpg",
+    "largura": 6000,
+    "altura": 4000
+   }
+  ],
+  "final": [
+   {
+    "arquivo": "final/c1.jpg",
+    "termo": "Spanish breakfast coffee toast",
+    "titulo": "File:Desayuno tradicional argentino con café con leche y tostadas en El Árbol Real de Puerto Iguazú.jpg",
+    "autor": "Horacio Cambeiro",
+    "licenca": "CC BY-SA 3.0",
+    "licenca_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "credito": "Foto: Horacio Cambeiro / Wikimedia Commons, CC BY-SA 3.0",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Desayuno_tradicional_argentino_con_caf%C3%A9_con_leche_y_tostadas_en_El_%C3%81rbol_Real_de_Puerto_Iguaz%C3%BA.jpg",
+    "largura": 4000,
+    "altura": 2225
+   }
+  ]
+ }
+}

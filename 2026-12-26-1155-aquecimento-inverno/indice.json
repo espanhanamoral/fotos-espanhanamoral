@@ -1,0 +1,250 @@
+{
+ "status": "ok",
+ "gerado_em": "2026-12-26T10:53:57Z",
+ "total": 19,
+ "erros": [],
+ "lote": "2026-12-26-1155-aquecimento-inverno",
+ "pedido_sha": "b615f86505989b22",
+ "pastas": {
+  "capa": [],
+  "s1": [
+   {
+    "arquivo": "s1/c1.jpg",
+    "termo": "Apartment building Valencia Spain balconies",
+    "titulo": "File:View from Balcony, Hotel Prince Park, Benidorm, 14 July 2016 (2).JPG",
+    "autor": "Kolforn",
+    "licenca": "CC BY 3.0",
+    "licenca_url": "https://creativecommons.org/licenses/by/3.0",
+    "credito": "Foto: Kolforn / Wikimedia Commons, CC BY 3.0",
+    "pagina": "https://commons.wikimedia.org/wiki/File:View_from_Balcony,_Hotel_Prince_Park,_Benidorm,_14_July_2016_(2).JPG",
+    "largura": 4608,
+    "altura": 3456
+   },
+   {
+    "arquivo": "s1/c2.jpg",
+    "termo": "Apartment building Valencia Spain balconies",
+    "titulo": "File:View from Balcony, Hotel Prince Park, Benidorm, 14 July 2016 (1).JPG",
+    "autor": "Kolforn",
+    "licenca": "CC BY 3.0",
+    "licenca_url": "https://creativecommons.org/licenses/by/3.0",
+    "credito": "Foto: Kolforn / Wikimedia Commons, CC BY 3.0",
+    "pagina": "https://commons.wikimedia.org/wiki/File:View_from_Balcony,_Hotel_Prince_Park,_Benidorm,_14_July_2016_(1).JPG",
+    "largura": 4608,
+    "altura": 3456
+   }
+  ],
+  "s2": [
+   {
+    "arquivo": "s2/c1.jpg",
+    "termo": "Butane gas cylinder Spain",
+    "titulo": "File:De Iglesia de Sant Magí a Bellver 14.jpg",
+    "autor": "Álvaro de la Paz Franco",
+    "licenca": "CC0",
+    "licenca_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "credito": "Foto: Álvaro de la Paz Franco / Wikimedia Commons, CC0",
+    "pagina": "https://commons.wikimedia.org/wiki/File:De_Iglesia_de_Sant_Mag%C3%AD_a_Bellver_14.jpg",
+    "largura": 5184,
+    "altura": 3456
+   }
+  ],
+  "s3": [],
+  "s4": [],
+  "s5": [
+   {
+    "arquivo": "s5/c1.jpg",
+    "termo": "Smart electricity meter",
+    "titulo": "File:Logarex smart household electricity meter build year 2023.jpg",
+    "autor": "RobbieIanMorrison",
+    "licenca": "CC BY 4.0",
+    "licenca_url": "https://creativecommons.org/licenses/by/4.0",
+    "credito": "Foto: RobbieIanMorrison / Wikimedia Commons, CC BY 4.0",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Logarex_smart_household_electricity_meter_build_year_2023.jpg",
+    "largura": 3600,
+    "altura": 3500
+   },
+   {
+    "arquivo": "s5/c2.jpg",
+    "termo": "Smart electricity meter",
+    "titulo": "File:Logarex smart household electricity meter build year 2023 no background.jpg",
+    "autor": "RobbieIanMorrison",
+    "licenca": "CC BY 4.0",
+    "licenca_url": "https://creativecommons.org/licenses/by/4.0",
+    "credito": "Foto: RobbieIanMorrison / Wikimedia Commons, CC BY 4.0",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Logarex_smart_household_electricity_meter_build_year_2023_no_background.jpg",
+    "largura": 2629,
+    "altura": 3180
+   },
+   {
+    "arquivo": "s5/c3.jpg",
+    "termo": "Smart electricity meter",
+    "titulo": "File:Logarex smart household electricity meter build year 2023 no display.jpg",
+    "autor": "RobbieIanMorrison",
+    "licenca": "CC BY 4.0",
+    "licenca_url": "https://creativecommons.org/licenses/by/4.0",
+    "credito": "Foto: RobbieIanMorrison / Wikimedia Commons, CC BY 4.0",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Logarex_smart_household_electricity_meter_build_year_2023_no_display.jpg",
+    "largura": 2629,
+    "altura": 3180
+   },
+   {
+    "arquivo": "s5/c4.jpg",
+    "termo": "Smart electricity meter",
+    "titulo": "File:Aclara I-210+ single phase smart electricity meter.jpg",
+    "autor": "277volts",
+    "licenca": "CC BY-SA 4.0",
+    "licenca_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "credito": "Foto: 277volts / Wikimedia Commons, CC BY-SA 4.0",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Aclara_I-210%2B_single_phase_smart_electricity_meter.jpg",
+    "largura": 4016,
+    "altura": 3016
+   },
+   {
+    "arquivo": "s5/c5.jpg",
+    "termo": "Smart electricity meter",
+    "titulo": "File:Aclara kV2c FITZALL 3-phase smart electricity meter.jpg",
+    "autor": "277volts",
+    "licenca": "CC BY-SA 4.0",
+    "licenca_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "credito": "Foto: 277volts / Wikimedia Commons, CC BY-SA 4.0",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Aclara_kV2c_FITZALL_3-phase_smart_electricity_meter.jpg",
+    "largura": 4016,
+    "altura": 3016
+   },
+   {
+    "arquivo": "s5/c6.jpg",
+    "termo": "Smart electricity meter",
+    "titulo": "File:Smart-meter-gateway.jpg",
+    "autor": "Pichiciago",
+    "licenca": "CC BY-SA 4.0",
+    "licenca_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "credito": "Foto: Pichiciago / Wikimedia Commons, CC BY-SA 4.0",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Smart-meter-gateway.jpg",
+    "largura": 2448,
+    "altura": 2448
+   },
+   {
+    "arquivo": "s5/c7.jpg",
+    "termo": "Smart electricity meter",
+    "titulo": "File:VIA Demos Smart Meter (4680911153).jpg",
+    "autor": "VIA Gallery from Hsintien, Taiwan",
+    "licenca": "CC BY 2.0",
+    "licenca_url": "https://creativecommons.org/licenses/by/2.0",
+    "credito": "Foto: VIA Gallery from Hsintien, Taiwan / Wikimedia Commons, CC BY 2.0",
+    "pagina": "https://commons.wikimedia.org/wiki/File:VIA_Demos_Smart_Meter_(4680911153).jpg",
+    "largura": 1504,
+    "altura": 1000
+   },
+   {
+    "arquivo": "s5/c8.jpg",
+    "termo": "Smart electricity meter",
+    "titulo": "File:Smart prepayment meter.jpg",
+    "autor": "SpicyPhoto",
+    "licenca": "CC0",
+    "licenca_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "credito": "Foto: SpicyPhoto / Wikimedia Commons, CC0",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Smart_prepayment_meter.jpg",
+    "largura": 3072,
+    "altura": 4096
+   }
+  ],
+  "s6": [
+   {
+    "arquivo": "s6/c1.jpg",
+    "termo": "Light bulb glowing",
+    "titulo": "File:Light bulb filament.jpg",
+    "autor": "GerifalteDelSabana",
+    "licenca": "CC BY-SA 4.0",
+    "licenca_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "credito": "Foto: GerifalteDelSabana / Wikimedia Commons, CC BY-SA 4.0",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Light_bulb_filament.jpg",
+    "largura": 3696,
+    "altura": 4000
+   },
+   {
+    "arquivo": "s6/c2.jpg",
+    "termo": "Light bulb glowing",
+    "titulo": "File:Incandescent bulb lamp glowing on a desk at night.jpg",
+    "autor": "Sihyeon0621",
+    "licenca": "CC BY-SA 4.0",
+    "licenca_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "credito": "Foto: Sihyeon0621 / Wikimedia Commons, CC BY-SA 4.0",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Incandescent_bulb_lamp_glowing_on_a_desk_at_night.jpg",
+    "largura": 2526,
+    "altura": 2105
+   },
+   {
+    "arquivo": "s6/c3.jpg",
+    "termo": "Light bulb glowing",
+    "titulo": "File:Glowing filament of an electric bulb.jpg",
+    "autor": "Marián Hubinský",
+    "licenca": "CC BY-SA 4.0",
+    "licenca_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "credito": "Foto: Marián Hubinský / Wikimedia Commons, CC BY-SA 4.0",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Glowing_filament_of_an_electric_bulb.jpg",
+    "largura": 3840,
+    "altura": 2880
+   },
+   {
+    "arquivo": "s6/c4.jpg",
+    "termo": "Light bulb glowing",
+    "titulo": "File:A glowing bulb in the dark, Jaipur, Rajasthan, India (2017).jpg",
+    "autor": "akshatsgi",
+    "licenca": "CC BY-SA 4.0",
+    "licenca_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "credito": "Foto: akshatsgi / Wikimedia Commons, CC BY-SA 4.0",
+    "pagina": "https://commons.wikimedia.org/wiki/File:A_glowing_bulb_in_the_dark,_Jaipur,_Rajasthan,_India_(2017).jpg",
+    "largura": 2592,
+    "altura": 4608
+   },
+   {
+    "arquivo": "s6/c5.jpg",
+    "termo": "Light bulb glowing",
+    "titulo": "File:Light bulb glowing and additional lights in a blurry background. Bokeh effect - Flickr - Ivan Radic.jpg",
+    "autor": "Ivan Radic",
+    "licenca": "CC BY 2.0",
+    "licenca_url": "https://creativecommons.org/licenses/by/2.0",
+    "credito": "Foto: Ivan Radic / Wikimedia Commons, CC BY 2.0",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Light_bulb_glowing_and_additional_lights_in_a_blurry_background._Bokeh_effect_-_Flickr_-_Ivan_Radic.jpg",
+    "largura": 6048,
+    "altura": 4024
+   },
+   {
+    "arquivo": "s6/c6.jpg",
+    "termo": "Light bulb glowing",
+    "titulo": "File:Glowing bulb filament - Flickr - SyamAstro (750,000 views - thank you^).jpg",
+    "autor": "SyamAstro (750,000 views - thank you!)",
+    "licenca": "Public domain",
+    "licenca_url": "",
+    "credito": "Foto: SyamAstro (750,000 views - thank you!) / Wikimedia Commons, Public domain",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Glowing_bulb_filament_-_Flickr_-_SyamAstro_(750,000_views_-_thank_you%5E).jpg",
+    "largura": 3131,
+    "altura": 3131
+   },
+   {
+    "arquivo": "s6/c7.jpg",
+    "termo": "Light bulb glowing",
+    "titulo": "File:Glowing bulbs (Unsplash).jpg",
+    "autor": "Patrick Tomasso impatrickt",
+    "licenca": "CC0",
+    "licenca_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "credito": "Foto: Patrick Tomasso impatrickt / Wikimedia Commons, CC0",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Glowing_bulbs_(Unsplash).jpg",
+    "largura": 4592,
+    "altura": 3448
+   },
+   {
+    "arquivo": "s6/c8.jpg",
+    "termo": "Light bulb glowing",
+    "titulo": "File:Filament bulb.jpg",
+    "autor": "Subasis Mahat",
+    "licenca": "CC BY-SA 4.0",
+    "licenca_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "credito": "Foto: Subasis Mahat / Wikimedia Commons, CC BY-SA 4.0",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Filament_bulb.jpg",
+    "largura": 6000,
+    "altura": 4000
+   }
+  ],
+  "final": []
+ }
+}

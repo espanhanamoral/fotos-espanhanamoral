@@ -1,0 +1,109 @@
+{
+ "status": "ok",
+ "gerado_em": "2026-12-27T10:58:16Z",
+ "total": 8,
+ "erros": [],
+ "lote": "2026-12-27-1155-duvidas-recem-chegado-b",
+ "pedido_sha": "7ae2a754a7e8e6fc",
+ "pastas": {
+  "s2": [],
+  "s3": [
+   {
+    "arquivo": "s3/c1.jpg",
+    "termo": "Tesorería General de la Seguridad Social",
+    "titulo": "File:Tesorería General de la Seguridad Social - Cádiz - IMG 20220401 212657.jpg",
+    "autor": "El Pantera",
+    "licenca": "CC BY-SA 4.0",
+    "licenca_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "credito": "Foto: El Pantera / Wikimedia Commons, CC BY-SA 4.0",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Tesorer%C3%ADa_General_de_la_Seguridad_Social_-_C%C3%A1diz_-_IMG_20220401_212657.jpg",
+    "largura": 3264,
+    "altura": 2448
+   },
+   {
+    "arquivo": "s3/c2.jpg",
+    "termo": "Tesorería General de la Seguridad Social",
+    "titulo": "File:Granada - Gran Vía de Colón nº 23 (Tesorería de la Seguridad Social) 01.jpg",
+    "autor": "Zarateman",
+    "licenca": "CC0",
+    "licenca_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "credito": "Foto: Zarateman / Wikimedia Commons, CC0",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Granada_-_Gran_V%C3%ADa_de_Col%C3%B3n_n%C2%BA_23_(Tesorer%C3%ADa_de_la_Seguridad_Social)_01.jpg",
+    "largura": 1536,
+    "altura": 2048
+   },
+   {
+    "arquivo": "s3/c3.jpg",
+    "termo": "Tesorería General de la Seguridad Social",
+    "titulo": "File:Granada - Gran Vía de Colón nº 23 (Tesorería General de la Seguridad Social).jpg",
+    "autor": "Zarateman",
+    "licenca": "CC0",
+    "licenca_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "credito": "Foto: Zarateman / Wikimedia Commons, CC0",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Granada_-_Gran_V%C3%ADa_de_Col%C3%B3n_n%C2%BA_23_(Tesorer%C3%ADa_General_de_la_Seguridad_Social).jpg",
+    "largura": 1402,
+    "altura": 2042
+   },
+   {
+    "arquivo": "s3/c4.jpg",
+    "termo": "Tesorería General de la Seguridad Social",
+    "titulo": "File:Granada - Gran Vía de Colón nº 23 (Tesorería de la Seguridad Social) 02.jpg",
+    "autor": "Zarateman",
+    "licenca": "CC0",
+    "licenca_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "credito": "Foto: Zarateman / Wikimedia Commons, CC0",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Granada_-_Gran_V%C3%ADa_de_Col%C3%B3n_n%C2%BA_23_(Tesorer%C3%ADa_de_la_Seguridad_Social)_02.jpg",
+    "largura": 1536,
+    "altura": 2048
+   },
+   {
+    "arquivo": "s3/c5.jpg",
+    "termo": "Tesorería General de la Seguridad Social",
+    "titulo": "File:Tesorería General de la Seguridad Social - Sevilla 002.jpg",
+    "autor": "Américo Toledano",
+    "licenca": "CC BY-SA 4.0",
+    "licenca_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "credito": "Foto: Américo Toledano / Wikimedia Commons, CC BY-SA 4.0",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Tesorer%C3%ADa_General_de_la_Seguridad_Social_-_Sevilla_002.jpg",
+    "largura": 4539,
+    "altura": 3404
+   },
+   {
+    "arquivo": "s3/c6.jpg",
+    "termo": "Tesorería General de la Seguridad Social",
+    "titulo": "File:Tesorería General de la Seguridad Social - Sevilla 003.jpg",
+    "autor": "Américo Toledano",
+    "licenca": "CC BY-SA 4.0",
+    "licenca_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "credito": "Foto: Américo Toledano / Wikimedia Commons, CC BY-SA 4.0",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Tesorer%C3%ADa_General_de_la_Seguridad_Social_-_Sevilla_003.jpg",
+    "largura": 4192,
+    "altura": 3144
+   },
+   {
+    "arquivo": "s3/c7.jpg",
+    "termo": "Tesorería General de la Seguridad Social",
+    "titulo": "File:Tesorería General de la Seguridad Social - Sevilla 001.jpg",
+    "autor": "Américo Toledano",
+    "licenca": "CC BY-SA 4.0",
+    "licenca_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "credito": "Foto: Américo Toledano / Wikimedia Commons, CC BY-SA 4.0",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Tesorer%C3%ADa_General_de_la_Seguridad_Social_-_Sevilla_001.jpg",
+    "largura": 4638,
+    "altura": 3479
+   },
+   {
+    "arquivo": "s3/c8.jpg",
+    "termo": "Tesorería General de la Seguridad Social",
+    "titulo": "File:Granada - Gran Vía de Colón nº 23 (Tesorería de la Seguridad Social) 04.jpg",
+    "autor": "Zarateman",
+    "licenca": "CC0",
+    "licenca_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "credito": "Foto: Zarateman / Wikimedia Commons, CC0",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Granada_-_Gran_V%C3%ADa_de_Col%C3%B3n_n%C2%BA_23_(Tesorer%C3%ADa_de_la_Seguridad_Social)_04.jpg",
+    "largura": 1536,
+    "altura": 2048
+   }
+  ]
+ }
+}

@@ -1,0 +1,134 @@
+{
+ "status": "ok",
+ "gerado_em": "2027-01-01T10:55:25Z",
+ "total": 10,
+ "erros": [],
+ "lote": "2027-01-01-1155-bate-volta-valencia-b",
+ "pedido_sha": "7b532de8c208478b",
+ "pastas": {
+  "s4": [
+   {
+    "arquivo": "s4/c1.jpg",
+    "termo": "Charco Azul Chulilla",
+    "titulo": "File:Riu Túria seen from Mirador Charco Azul y comienzo de ruta, near Chulilla, Valencia, Spain 02.jpg",
+    "autor": "KaiKemmann",
+    "licenca": "CC BY-SA 4.0",
+    "licenca_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "credito": "Foto: KaiKemmann / Wikimedia Commons, CC BY-SA 4.0",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Riu_T%C3%BAria_seen_from_Mirador_Charco_Azul_y_comienzo_de_ruta,_near_Chulilla,_Valencia,_Spain_02.jpg",
+    "largura": 4022,
+    "altura": 2810
+   },
+   {
+    "arquivo": "s4/c2.jpg",
+    "termo": "Charco Azul Chulilla",
+    "titulo": "File:Riu Túria seen from Mirador Charco Azul y comienzo de ruta, near Chulilla, Valencia, Spain 01.jpg",
+    "autor": "KaiKemmann",
+    "licenca": "CC BY-SA 4.0",
+    "licenca_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "credito": "Foto: KaiKemmann / Wikimedia Commons, CC BY-SA 4.0",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Riu_T%C3%BAria_seen_from_Mirador_Charco_Azul_y_comienzo_de_ruta,_near_Chulilla,_Valencia,_Spain_01.jpg",
+    "largura": 4030,
+    "altura": 2917
+   }
+  ],
+  "s6": [
+   {
+    "arquivo": "s6/c1.jpg",
+    "termo": "Altea",
+    "titulo": "File:Vistes des d'Altea 01.jpg",
+    "autor": "Borja Fuster",
+    "licenca": "CC BY-SA 4.0",
+    "licenca_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "credito": "Foto: Borja Fuster / Wikimedia Commons, CC BY-SA 4.0",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Vistes_des_d%27Altea_01.jpg",
+    "largura": 3000,
+    "altura": 4000
+   },
+   {
+    "arquivo": "s6/c2.jpg",
+    "termo": "Altea",
+    "titulo": "File:Iglesia de San Miguel Arcángel, Altea, Alicante, España, 2023-01-21, DD 48.jpg",
+    "autor": "Diego Delso",
+    "licenca": "CC BY-SA 4.0",
+    "licenca_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "credito": "Foto: Diego Delso / Wikimedia Commons, CC BY-SA 4.0",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Iglesia_de_San_Miguel_Arc%C3%A1ngel,_Altea,_Alicante,_Espa%C3%B1a,_2023-01-21,_DD_48.jpg",
+    "largura": 5638,
+    "altura": 5638
+   },
+   {
+    "arquivo": "s6/c3.jpg",
+    "termo": "Altea",
+    "titulo": "File:FGV 2503 Olla Altea - Calp.jpg",
+    "autor": "Kabelleger",
+    "licenca": "CC BY-SA 4.0",
+    "licenca_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "credito": "Foto: Kabelleger / Wikimedia Commons, CC BY-SA 4.0",
+    "pagina": "https://commons.wikimedia.org/wiki/File:FGV_2503_Olla_Altea_-_Calp.jpg",
+    "largura": 8249,
+    "altura": 3348
+   },
+   {
+    "arquivo": "s6/c4.jpg",
+    "termo": "Altea",
+    "titulo": "File:Assorted afotejos from Altea 06.jpg",
+    "autor": "B25es",
+    "licenca": "CC BY-SA 4.0",
+    "licenca_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "credito": "Foto: B25es / Wikimedia Commons, CC BY-SA 4.0",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Assorted_afotejos_from_Altea_06.jpg",
+    "largura": 3648,
+    "altura": 2736
+   },
+   {
+    "arquivo": "s6/c5.jpg",
+    "termo": "Altea",
+    "titulo": "File:Altea, Església de Sant Francesc.jpg",
+    "autor": "PiotrMig",
+    "licenca": "CC BY-SA 4.0",
+    "licenca_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "credito": "Foto: PiotrMig / Wikimedia Commons, CC BY-SA 4.0",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Altea,_Esgl%C3%A9sia_de_Sant_Francesc.jpg",
+    "largura": 3024,
+    "altura": 4032
+   },
+   {
+    "arquivo": "s6/c6.jpg",
+    "termo": "Altea",
+    "titulo": "File:Altea Església del Consol.jpg",
+    "autor": "Borja Fuster",
+    "licenca": "CC BY-SA 4.0",
+    "licenca_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "credito": "Foto: Borja Fuster / Wikimedia Commons, CC BY-SA 4.0",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Altea_Esgl%C3%A9sia_del_Consol.jpg",
+    "largura": 3000,
+    "altura": 4000
+   },
+   {
+    "arquivo": "s6/c7.jpg",
+    "termo": "Altea",
+    "titulo": "File:Altea carrer de Santa Bàrbara.jpg",
+    "autor": "Borja Fuster",
+    "licenca": "CC BY-SA 4.0",
+    "licenca_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "credito": "Foto: Borja Fuster / Wikimedia Commons, CC BY-SA 4.0",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Altea_carrer_de_Santa_B%C3%A0rbara.jpg",
+    "largura": 3000,
+    "altura": 4000
+   },
+   {
+    "arquivo": "s6/c8.jpg",
+    "termo": "Altea",
+    "titulo": "File:Acte d'homenatge i presentació de les activitats Any Carmelina a Altea el 15 de juliol 2020 6.jpg",
+    "autor": "Urfeguar",
+    "licenca": "CC BY-SA 4.0",
+    "licenca_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "credito": "Foto: Urfeguar / Wikimedia Commons, CC BY-SA 4.0",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Acte_d%27homenatge_i_presentaci%C3%B3_de_les_activitats_Any_Carmelina_a_Altea_el_15_de_juliol_2020_6.jpg",
+    "largura": 4000,
+    "altura": 2250
+   }
+  ]
+ }
+}

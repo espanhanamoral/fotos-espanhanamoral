@@ -1,0 +1,207 @@
+{
+ "status": "ok",
+ "gerado_em": "2027-01-02T10:55:59Z",
+ "total": 16,
+ "erros": [],
+ "lote": "2027-01-02-1155-rebajas-janeiro-b",
+ "pedido_sha": "0f9fb2dc6c0fe232",
+ "pastas": {
+  "s6": [
+   {
+    "arquivo": "s6/c1.jpg",
+    "termo": "Cardboard boxes",
+    "titulo": "File:Skateboarder jumping over a cardboard box at Skatepark des Ursulines in Brussels, Belgium (DSCF4497-cropped).jpg",
+    "autor": "Trougnouf",
+    "licenca": "CC BY 4.0",
+    "licenca_url": "https://creativecommons.org/licenses/by/4.0",
+    "credito": "Foto: Trougnouf / Wikimedia Commons, CC BY 4.0",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Skateboarder_jumping_over_a_cardboard_box_at_Skatepark_des_Ursulines_in_Brussels,_Belgium_(DSCF4497-cropped).jpg",
+    "largura": 2966,
+    "altura": 2423
+   },
+   {
+    "arquivo": "s6/c2.jpg",
+    "termo": "Cardboard boxes",
+    "titulo": "File:Piles of Cardboard boxes in Beijing.jpg",
+    "autor": "Lordcolus",
+    "licenca": "CC BY 2.0",
+    "licenca_url": "https://creativecommons.org/licenses/by/2.0",
+    "credito": "Foto: Lordcolus / Wikimedia Commons, CC BY 2.0",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Piles_of_Cardboard_boxes_in_Beijing.jpg",
+    "largura": 4928,
+    "altura": 3264
+   },
+   {
+    "arquivo": "s6/c3.jpg",
+    "termo": "Cardboard boxes",
+    "titulo": "File:Cardboard box.jpg",
+    "autor": "MrBeastRapper",
+    "licenca": "CC BY-SA 4.0",
+    "licenca_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "credito": "Foto: MrBeastRapper / Wikimedia Commons, CC BY-SA 4.0",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Cardboard_box.jpg",
+    "largura": 3024,
+    "altura": 4032
+   },
+   {
+    "arquivo": "s6/c4.jpg",
+    "termo": "Cardboard boxes",
+    "titulo": "File:Colorblends wholesale flower bulbs cardboard box.jpg",
+    "autor": "Bob Jenkins",
+    "licenca": "CC BY 2.0",
+    "licenca_url": "https://creativecommons.org/licenses/by/2.0",
+    "credito": "Foto: Bob Jenkins / Wikimedia Commons, CC BY 2.0",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Colorblends_wholesale_flower_bulbs_cardboard_box.jpg",
+    "largura": 5184,
+    "altura": 3456
+   },
+   {
+    "arquivo": "s6/c5.jpg",
+    "termo": "Cardboard boxes",
+    "titulo": "File:Antarctica - South Pole Cardboard Box \"Disc Golf - Gym\".jpg",
+    "autor": "Eli Duke",
+    "licenca": "CC BY-SA 2.0",
+    "licenca_url": "https://creativecommons.org/licenses/by-sa/2.0",
+    "credito": "Foto: Eli Duke / Wikimedia Commons, CC BY-SA 2.0",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Antarctica_-_South_Pole_Cardboard_Box_%22Disc_Golf_-_Gym%22.jpg",
+    "largura": 2448,
+    "altura": 3264
+   },
+   {
+    "arquivo": "s6/c6.jpg",
+    "termo": "Cardboard boxes",
+    "titulo": "File:Cardboard boxes in different sizes for sale - Thailand Post.JPG",
+    "autor": "User:Mattes",
+    "licenca": "CC BY-SA 3.0",
+    "licenca_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "credito": "Foto: User:Mattes / Wikimedia Commons, CC BY-SA 3.0",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Cardboard_boxes_in_different_sizes_for_sale_-_Thailand_Post.JPG",
+    "largura": 2112,
+    "altura": 2816
+   },
+   {
+    "arquivo": "s6/c7.jpg",
+    "termo": "Cardboard boxes",
+    "titulo": "File:Box.agr.jpg",
+    "autor": "ArnoldReinhold",
+    "licenca": "CC BY-SA 3.0",
+    "licenca_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+    "credito": "Foto: ArnoldReinhold / Wikimedia Commons, CC BY-SA 3.0",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Box.agr.jpg",
+    "largura": 1442,
+    "altura": 1140
+   },
+   {
+    "arquivo": "s6/c8.jpg",
+    "termo": "Cardboard boxes",
+    "titulo": "File:Open cardboard box husky.png",
+    "autor": "Husky",
+    "licenca": "Public domain",
+    "licenca_url": "",
+    "credito": "Foto: Husky / Wikimedia Commons, Public domain",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Open_cardboard_box_husky.png",
+    "largura": 1200,
+    "altura": 1200
+   }
+  ],
+  "final": [],
+  "capa": [
+   {
+    "arquivo": "capa/c1.jpg",
+    "termo": "Soldes vitrine",
+    "titulo": "File:Vitrine des magasins de luxe Cartier, Genève.jpg",
+    "autor": "Yann Forget",
+    "licenca": "CC BY-SA 4.0",
+    "licenca_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "credito": "Foto: Yann Forget / Wikimedia Commons, CC BY-SA 4.0",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Vitrine_des_magasins_de_luxe_Cartier,_Gen%C3%A8ve.jpg",
+    "largura": 4361,
+    "altura": 3264
+   },
+   {
+    "arquivo": "capa/c2.jpg",
+    "termo": "Soldes vitrine",
+    "titulo": "File:Carl Holsøe - Interiør fra en dagligstue med vitrine og kommode med lysestager og vase.png",
+    "autor": "Carl Holsøe",
+    "licenca": "Public domain",
+    "licenca_url": "",
+    "credito": "Foto: Carl Holsøe / Wikimedia Commons, Public domain",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Carl_Hols%C3%B8e_-_Interi%C3%B8r_fra_en_dagligstue_med_vitrine_og_kommode_med_lysestager_og_vase.png",
+    "largura": 2488,
+    "altura": 2965
+   },
+   {
+    "arquivo": "capa/c3.jpg",
+    "termo": "Soldes vitrine",
+    "titulo": "File:G7-GE-14juin26-095-QuaiBergues.jpg",
+    "autor": "MHM55",
+    "licenca": "CC BY-SA 4.0",
+    "licenca_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "credito": "Foto: MHM55 / Wikimedia Commons, CC BY-SA 4.0",
+    "pagina": "https://commons.wikimedia.org/wiki/File:G7-GE-14juin26-095-QuaiBergues.jpg",
+    "largura": 2948,
+    "altura": 1818
+   },
+   {
+    "arquivo": "capa/c4.jpg",
+    "termo": "Soldes vitrine",
+    "titulo": "File:Breizh Cola in Japan ! Du Breizh Cola au Japon.jpg",
+    "autor": "Stéfan Le Dû from Nantes, France",
+    "licenca": "CC BY-SA 2.0",
+    "licenca_url": "https://creativecommons.org/licenses/by-sa/2.0",
+    "credito": "Foto: Stéfan Le Dû from Nantes, France / Wikimedia Commons, CC BY-SA 2.0",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Breizh_Cola_in_Japan_!_Du_Breizh_Cola_au_Japon.jpg",
+    "largura": 3072,
+    "altura": 2304
+   },
+   {
+    "arquivo": "capa/c5.jpg",
+    "termo": "Soldes vitrine",
+    "titulo": "File:Canapé Gondole - Marcel Coard (27874667539).jpg",
+    "autor": "Tim Evanson from Cleveland Heights, Ohio, USA",
+    "licenca": "CC BY-SA 2.0",
+    "licenca_url": "https://creativecommons.org/licenses/by-sa/2.0",
+    "credito": "Foto: Tim Evanson from Cleveland Heights, Ohio / Wikimedia Commons, CC BY-SA 2.0",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Canap%C3%A9_Gondole_-_Marcel_Coard_(27874667539).jpg",
+    "largura": 2500,
+    "altura": 1345
+   },
+   {
+    "arquivo": "capa/c6.jpg",
+    "termo": "Soldes vitrine",
+    "titulo": "File:Canapé Gondole detail 02 - Marcel Coard (27874675159).jpg",
+    "autor": "Tim Evanson from Cleveland Heights, Ohio, USA",
+    "licenca": "CC BY-SA 2.0",
+    "licenca_url": "https://creativecommons.org/licenses/by-sa/2.0",
+    "credito": "Foto: Tim Evanson from Cleveland Heights, Ohio / Wikimedia Commons, CC BY-SA 2.0",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Canap%C3%A9_Gondole_detail_02_-_Marcel_Coard_(27874675159).jpg",
+    "largura": 2500,
+    "altura": 1650
+   },
+   {
+    "arquivo": "capa/c7.jpg",
+    "termo": "Soldes vitrine",
+    "titulo": "File:Canapé Gondole detail 01 - Marcel Coard (39622415062).jpg",
+    "autor": "Tim Evanson from Cleveland Heights, Ohio, USA",
+    "licenca": "CC BY-SA 2.0",
+    "licenca_url": "https://creativecommons.org/licenses/by-sa/2.0",
+    "credito": "Foto: Tim Evanson from Cleveland Heights, Ohio / Wikimedia Commons, CC BY-SA 2.0",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Canap%C3%A9_Gondole_detail_01_-_Marcel_Coard_(39622415062).jpg",
+    "largura": 1667,
+    "altura": 2500
+   },
+   {
+    "arquivo": "capa/c8.jpg",
+    "termo": "Soldes vitrine",
+    "titulo": "File:Coin de la rue du Bac et de la rue Saint-Dominique, 7ème arrondissement, Paris, PH83687.jpg",
+    "autor": "Marville, Charles (Charles-François Bossu, dit) (17–07–1813 - 01–06–1879), photographe",
+    "licenca": "CC0",
+    "licenca_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "credito": "Foto: Marville, Charles (Charles-François Boss / Wikimedia Commons, CC0",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Coin_de_la_rue_du_Bac_et_de_la_rue_Saint-Dominique,_7%C3%A8me_arrondissement,_Paris,_PH83687.jpg",
+    "largura": 3000,
+    "altura": 2166
+   }
+  ]
+ }
+}
